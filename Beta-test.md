@@ -34,6 +34,7 @@ Please send an email to hesicong@gmail.com with the following information:
 * Your computer specifications
 
 Upon receiving your email, I will review it. If eligible, you will receive the license information.
+Installation guide: https://github.com/derekhe/xplane-map-enhancement-release/wiki/Instructions-for-installing-X%E2%80%90Plane-Map-Enhancement
 
 ## Deadline:
 
