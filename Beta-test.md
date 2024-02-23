@@ -6,6 +6,8 @@
 * Have a strong curiosity, be able to test various scenarios and put forward suggestions for improvement
 * Have used MSFS2020 Map Enhancement (preferred)
 * After successful use, you are welcome to show off in various groups, you can record videos and send them to Youtube, etc. If you have any videos, please let me know.
+* Only windows system is supported.
+* XP11 and XP12 are tested, you can use either.
 
 ## Responsibilities:
 
