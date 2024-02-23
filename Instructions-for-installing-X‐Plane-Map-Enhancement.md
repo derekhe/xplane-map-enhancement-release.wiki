@@ -23,6 +23,10 @@
 * You can change the cache directory to any location you want.
 * The recommended cache size is above 10G, but you can adjust it according to your needs.
 
+**FAQ:**
+
+Please go to FAQ pages for known issues.
+
 **During the test**
 
 * Please raise an issue here with detailed information: https://github.com/derekhe/xplane-map-enhancement-release/issues
