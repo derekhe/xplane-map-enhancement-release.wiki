@@ -27,6 +27,8 @@ Please send an email to hesicong@gmail.com with the following information:
 * Your X-Plane experience
 * Your computer specifications
 
+Upon receiving your email, I will review it. If eligible, you will receive the license information.
+
 ## Deadline:
 
 Applications will be accepted until March 15, 2024.
