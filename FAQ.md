@@ -1,4 +1,9 @@
-# Why the airport ground is blurry?
+## Why is the airport ground blurry?
 
-This is by design to reduce the loading time. It only loads low detailed images when loading the game, when you fly into the sky, it should be fine. 
-If you don't like it, you can try turn if off in "Settings" -> "Fast Load". 
+This is done intentionally to reduce the loading time. When you first load the game, it only loads low-detail images. Once you fly into the sky, the ground textures should become clearer.
+
+If you don't like this, you can disable it in "Settings" -> "Fast Load".
+
+## Why are there red rectangles?
+
+These red rectangles appear due to network load failures. To fix this, try adjusting the "Network timeout" setting in "Settings" -> "Advanced settings". Increase the timeout slightly, but be careful not to set it too long to avoid making XPlane unresponsive.
