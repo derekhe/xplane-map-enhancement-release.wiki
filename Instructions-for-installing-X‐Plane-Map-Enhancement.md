@@ -22,3 +22,8 @@
 * The installation path for X-Plane Map Enhancement is C:\Program Files\X-Plane Map Enhancement by default.
 * You can change the cache directory to any location you want.
 * The recommended cache size is above 10G, but you can adjust it according to your needs.
+
+**During the test**
+
+* Please raise an issue here with detailed information: https://github.com/derekhe/xplane-map-enhancement-release/issues
+* If you have other ideas, please discuss here: https://github.com/derekhe/xplane-map-enhancement-release/discussions
