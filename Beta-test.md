@@ -13,6 +13,10 @@
 * Provide feedback on the beta version, including bug reports and suggestions for improvement
 * Help other users with installation and usage problems
 
+## Note:
+
+Please be aware that this is a beta test, and you may encounter issues while using the software. Everything is subject to change in the final version.
+
 ## Benefits:
 
 * Get early access to the latest X-Plane Map Enhancement features
