@@ -6,6 +6,7 @@
 * https://github.com/derekhe/xplane-map-enhancement-release/releases/tag/v0.0.99
 * https://github.com/derekhe/xplane-map-enhancement-release/releases/tag/basepackage
 2. Install X-Plane Map Enhancement Setup.exe
+3. Install WinFSP from: https://winfsp.dev/rel/
 4. **After installation, you must restart your computer**
 5. Extract the files from the base package to a fixed directory, such as the D:\xplane-scenery directory. After decompression, you should see 7 directories, namely yAutoOrtho_Overlays and 6 directories starting with z_ao. It is recommended to use 7zip for decompression, which will be faster.
 6. Before opening the game, open the desktop X-Plane Map Enhancement to enter the main interface
