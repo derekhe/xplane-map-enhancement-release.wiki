@@ -1,3 +1,5 @@
+# NOTE: The first batch of beta testers seats is full now, and will open later. Please stay tuned for next batch.
+
 # X-Plane Map Enhancement Beta Testers Wanted
 ## Requirements:
 * Have used X-Plane for over 1 year and can correctly install various plugins
