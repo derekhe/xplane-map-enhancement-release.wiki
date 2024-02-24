@@ -26,7 +26,7 @@
 
 **FAQ:**
 
-Please go to FAQ pages for known issues.
+Please go to FAQ pages for known issues. https://github.com/derekhe/xplane-map-enhancement-release/wiki/FAQ
 
 **During the test**
 
