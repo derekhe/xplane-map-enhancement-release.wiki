@@ -32,3 +32,4 @@ Please go to FAQ pages for known issues.
 
 * Please raise an issue here with detailed information: https://github.com/derekhe/xplane-map-enhancement-release/issues
 * If you have other ideas, please discuss here: https://github.com/derekhe/xplane-map-enhancement-release/discussions
+* Join discord discussion: https://discord.gg/k7grWc4d
