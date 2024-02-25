@@ -1,5 +1,9 @@
 # Known issues
 
+## What's the normal loading time?
+
+The loading time depends on the departure location, your plugins, and your network speed. It normally loads around 10,000 images before flight. If you experience slow loading, you can turn on the "Fast Load" settings in "Advanced Settings," but the airport will be blurry until you take off.
+
 ## Why is the airport ground blurry?
 
 This is done intentionally to reduce the loading time. When you first load the game, it only loads low-detail images. Once you fly into the sky, the ground textures should become clearer.
