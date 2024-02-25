@@ -2,7 +2,7 @@
 
 **Steps:**
 
-1. Download the installation file and all base packages: 
+1. Download the installation file and **all** base packages: 
 * https://github.com/derekhe/xplane-map-enhancement-release/releases/tag/v0.0.99
 * https://github.com/derekhe/xplane-map-enhancement-release/releases/tag/basepackage
 2. Install X-Plane Map Enhancement Setup.exe
