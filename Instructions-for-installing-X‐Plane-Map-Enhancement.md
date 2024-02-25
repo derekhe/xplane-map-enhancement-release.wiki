@@ -9,7 +9,7 @@
 3. Install WinFSP from: https://winfsp.dev/rel/
 4. **After installation, you must restart your computer**
 5. Extract the files from the base package to a fixed directory, such as the D:\xplane-scenery directory. **Don't extract them directly to Custome Scenery folder**. After decompression, you should see 7 directories, namely yAutoOrtho_Overlays and 6 directories starting with z_ao. It is recommended to use 7zip for decompression, which will be faster.
-6. Before opening the game, open the desktop X-Plane Map Enhancement to enter the main interface
+6. **Before opening the game**, open the desktop X-Plane Map Enhancement to enter the main interface
 7. Find the License interface, enter your name and email to link the device.
 10. Click the gear icon on the left sidebar to enter the settings interface
 11. Set the first path in Scenery Options to the installation path of xp, which is usually in:\SteamLibrary\steamapps\common\X-Plane 12 if installed by Steam
