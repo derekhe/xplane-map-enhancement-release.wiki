@@ -2,9 +2,8 @@
 
 **Steps:**
 
-1. Download the installation file and **all** base packages: 
-* https://github.com/derekhe/xplane-map-enhancement-release/releases/tag/v0.0.99
-* https://github.com/derekhe/xplane-map-enhancement-release/releases/tag/basepackage
+1. Download the installation file: https://github.com/derekhe/xplane-map-enhancement-release/releases/
+1. Download **all** base packages (if you know where to fly, then you can download just some areas): https://github.com/derekhe/xplane-map-enhancement-release/releases/tag/basepackage
 2. Install X-Plane Map Enhancement Setup.exe
 3. Install WinFSP from: https://winfsp.dev/rel/
 4. **After installation, you must restart your computer**
