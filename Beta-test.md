@@ -1,4 +1,4 @@
-# NOTE: The first batch of beta testers seats is full now, and will open later. Please stay tuned for next batch.
+# Thanks for interested in. Now public test is open. Please follow the instructions to install and play: https://github.com/derekhe/xplane-map-enhancement-release/wiki/Instructions-for-installing-X%E2%80%90Plane-Map-Enhancement
 
 # X-Plane Map Enhancement Beta Testers Wanted
 ## Requirements:
