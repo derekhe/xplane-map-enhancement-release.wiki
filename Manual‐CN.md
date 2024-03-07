@@ -14,11 +14,7 @@
 
 下载链接：https://pan.baidu.com/s/14RGPstHzxdaH2ZsbrjPSgQ?pwd=ga9o
 
-说明：网盘中包含多个压缩文件，后缀名是.exe .001 .002 .003等，需要下载全部文件后，使用下载的exe进行解压。（也可以用7zip等工具解压）
-
-解压底包中的文件到一个固定目录中，例如D:\xplane-scenery目录。基础包不能放入到XPlane的地景目录里。
-
-注意：由于底包文件较大，包含的小文件非常多，解压时间较长，请耐心等待。请解压到固态硬盘上，机械硬盘或者移动硬盘上解压速度会非常慢。
+说明：网盘中包含多个压缩文件，后缀名是.exe .001 .002 .003等，需要下载全部文件放到一个固定目录中，例如D:\xplane-scenery。【基础包不能放入到XPlane的地景目录里】0.9.4版本及以后【不需要解压】
 
 ### 可选安装
 如果你知道你飞哪里，可以只下载对应的地图包，如果不清楚，【建议下载全部地图包】。
@@ -33,18 +29,6 @@
 * z_ao_na：北美
 * z_ao_sa：南非
 * z_ao_aus_pac：澳洲
-
-### 解压后目录结构
-解压后的目录结构应该如下，请注意常见的问题是解压后目录里面还有一层一样的目录，这是不对的，应该是直接解压到指定目录下。
-```
-yAutoOrtho_Overlays
-yAutoOrtho_Overlays\Earth nav data
-z_ao_afr
-z_ao_afr\Earth nav data
-z_ao_afr\terrian
-z_ao_afr\textures
-..其他目录类似....
-```
     
 ## winfsp-2.0.23075_3.msi （可选）
 如您的计算机里已经安装了最新版本的本软件，可不需要重新安装，如您的计算机里是旧版本的本软件，必须删除后重新安装。
@@ -55,7 +39,7 @@ z_ao_afr\textures
 1. 在打开游戏前，打开桌面X-Plane Map Enhancement进入主界面
 2. 点击左边侧边栏小齿轮进入设置界面，有三个地方【必须】要设置
 3. Scenary Options中中的第一个路径为xp的安装路径，如果是Steam安装的一般在:\SteamLibrary\steamapps\common\X-Plane 12
-4. 第二个目录设置为底包解压的目录，例如D:\xplane-scenery
+4. 第二个目录设置为底包的目录，例如D:\xplane-scenery
 5. 设置Cache options目录，该目录为缓存文件，缓存大小建议60G以上
 6. 设置好以后进入主界面选择需要的地图（可以先试试Bing或者ArcGIS），然后点击Start应该就可以了。如果需要尝试谷歌地图、苹果地图，请在Proxy Settings中配置好HTTP Proxy。
 8. 启动游戏，选择机场正常飞行即可。测试阶段不需要授权。
