@@ -3,8 +3,13 @@
 **Steps:**
 
 1. Download the installation file: https://github.com/derekhe/xplane-map-enhancement-release/releases/
-1. Download **all** base packages to a directory, such as the D:\xplane-scenery directory. **Don't put them directly to X-Plane Custom Scenery folder**.  (if you know where to fly, then you can download just some areas): https://github.com/derekhe/xplane-map-enhancement-release/releases/tag/basepackage-direct-read
-2. Install X-Plane Map Enhancement Setup.exe
+1. Download **all** base packages to a standalone directory, such as the D:\xplane-scenery directory. 
+* Don't put them directly to X-Plane Custom Scenery folder**.  (if you know where to fly, then you can download just some areas): https://github.com/derekhe/xplane-map-enhancement-release/releases/tag/basepackage-direct-read
+* Don't extract them
+* The folder should like this: 
+<img src="https://github.com/derekhe/xplane-map-enhancement-release/assets/1734077/8f19e96a-f827-43ee-812a-f18ee93ca17d" height=600/>
+
+3. Install X-Plane Map Enhancement Setup.exe
 3. Install WinFSP from: https://winfsp.dev/rel/
 4. **After installation, you must restart your computer**
 6. **Before opening the game**, open the desktop X-Plane Map Enhancement to enter the main interface
