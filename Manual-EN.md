@@ -22,11 +22,11 @@ Instructions:
 - Starting from version 0.9.4, there is **no need to extract** the files.
 - The base package must be stored on an **NTFS-formatted** hard drive. Internal drives typically meet this requirement, while external drives may use formats like exFAT, which cannot be mapped.
 - Verify that file names are correct (see screenshots below):
-  ![file-list](images/file-list-without-folder.png)
+  ![file-list](images/file-list-without-folder.png)<br/>
   After running the software once, it will automatically create several empty folders, which is normal:
-  ![file-list](images/file-list.png)
+  ![file-list](images/file-list.png)<br/>
 - If you're familiar with it, you can use 7-Zip's testing feature to verify the integrity of all files:
-  ![crc-check](images/crc-check.png)
+  ![crc-check](images/crc-check.png)<br/>
 - In X-Plane's Custom Scenery folder:
   - **Do not include** any folders starting with `z_ao_` or the `yAutoOrtho_Overlays` folder. If present, it might be remnants from a previous AutoOrtho installation; please clean it up.
   - Remove any Ortho4XP map folders, as Ortho4XP can overwrite the enhanced maps.
