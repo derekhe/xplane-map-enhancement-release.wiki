@@ -91,7 +91,7 @@ Google Maps、Apple Maps需要配置代理服务器方可使用。
 
 请按照界面提示进行处理，这个没有什么好的办法。
 
-<img alt="img.png" height="400" src="startup-error.png"/>
+<img alt="img.png" height="400" src="./images/startup-error.png"/>
 
 ### 点击开始后，弹出对话框提示错误
 
