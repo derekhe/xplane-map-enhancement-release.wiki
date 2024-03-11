@@ -42,7 +42,7 @@
 
 下载链接：https://pan.baidu.com/s/14RGPstHzxdaH2ZsbrjPSgQ?pwd=ga9o
 
-说明：网盘中包含多个压缩文件，后缀名是.exe .001 .002 .003等，需要下载全部文件放到一个固定目录中，例如D:\xplane-scenery。
+说明：网盘中basepackage目录中的文件是底包。底包包含多个压缩文件，后缀名是.exe .001 .002 .003等，需要下载全部文件放到一个固定目录中，例如D:\xplane-scenery。
 
 注意事项：
 * 【不能】放入到XPlane的安装目录里
@@ -51,7 +51,7 @@
 * 【不要】放到机械硬盘或者移动硬盘中，因为读取速度会很慢，会导致卡顿。
 * 0.9.4版本及以后【不需要解压】
 * 【必须】要放到【NTFS格式】的硬盘中，通常你安装的内置的硬盘不会有问题，移动硬盘可能是exFAT之类的格式，无法映射的。
-* 【确保】文件名称正确，如截图（截图未显示所有文件）：<br/>
+* 【确保】文件名称正确，(00021F84.png)如截图（截图未显示所有文件）：<br/>
 ![file-list](images/file-list-without-folder.png)<br/>
 当运行过一次以后后自动创建几个空的文件夹，是正常现象，不用理会。<br/>
 ![file-list](images/file-list.png)<br/>
@@ -90,7 +90,7 @@
 2. 点击左边侧边栏小齿轮进入设置界面，有三个地方【必须】要设置
    <img alt="alt text" height="500" src="images/basic-settings.png"/>
    * 【Scenery文件夹配置】中的第一个路径为xp的安装路径，如果是Steam安装的一般在:\SteamLibrary\steamapps\common\X-Plane 12
-   * 第二个目录设置为底包的目录，例如D:\xplane-scenery
+   * 第二个目录设置为底包的目录，例如D:\xplane-scenery。如果你网盘下载的是basepackage目录，有可能有一个basepackage目录，那么应该设置为D:\xplane-scenery\basepackage。原则是目录里面不能有二级目录，直接是压缩包文件。
    * 设置【缓存选项】目录，该目录为缓存文件，缓存大小建议60G以上，【一定要】放到固态硬盘中，防止卡顿。
 3. 设置【高级设置】<br/>
    <img alt="alt text" height="500" src="images/advanced-settings.png"/><br/>
@@ -121,6 +121,9 @@ Google Maps、Apple Maps需要配置代理服务器方可使用。
 <img alt="img.png" height="400" src="./images/startup-error.png"/>
 
 ## 3.2. 点击开始后，弹出对话框提示错误
+
+* 请确保底包目录设置正确，目录下直接是那些压缩文件，不要有二级目录。<br/>
+![alt text](a8e77633f9d8459d64756559ec924fd3.jpeg)
 
 * 请确保前面设置阶段各个目录设置正确，如果是移动过文件夹请重新设置<br/>
 <img alt="images/img_2.png" height="300" src="./images/host-map.png"/>
