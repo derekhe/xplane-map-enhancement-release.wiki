@@ -43,7 +43,7 @@ If you know the specific area you'll be flying in, you can choose to download on
 - **z_ao_asi**: Asia
 - **z_ao_eur**: Europe
 - **z_ao_na**: North America
-- **z_ao_sa**: South Africa
+- **z_ao_sa**: South America
 - **z_ao_aus_pac**: Australia
 
 ## 1.4. winfsp-2.0.23075_3.msi (Optional)
@@ -112,6 +112,11 @@ Detailed steps:
 3. The `z_ao`-prefixed folders should each contain three subfolders: `Earth nav data`, `terrain`, and `textures`.
 4. In the `scenery_packs.ini` file, ensure the following directories appear at the **bottom**:
    ![scenery-packs.ini](scenery-packs.png)
+
+Commonly used plugins that may conflict with the enhanced maps:
+* Ortho4XP
+* HD global Surface 4
+
 ## 3.4. Slow Map Loading
 
 The speed at which maps load is influenced by your network connection. If your network is slow, map loading can take longer. You can try enabling the **Fast Load** option to speed up the process.

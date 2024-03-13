@@ -73,7 +73,7 @@
 * z_ao_asi：亚洲
 * z_ao_eur：欧洲
 * z_ao_na：北美
-* z_ao_sa：南非
+* z_ao_sa：南美
 * z_ao_aus_pac：澳洲
     
 ## 1.4. winfsp-2.0.23075_3.msi （可选）
@@ -143,6 +143,10 @@ Google Maps、Apple Maps需要配置代理服务器方可使用。
 3. z_ao打头的文件夹里面应该有三个文件夹：Earth nav data、terrain、textures
 4. scenery_packs.ini中应该有以下几个目录，并且出现在【最底下】<br/>
    <img alt="img.png" height="500" src="scenery-packs.ini"/>
+
+目前有冲突的地景：
+* Ortho4XP
+* HD global Surface 4
 
 ## 3.4. 地图载入速度慢
 
