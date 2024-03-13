@@ -55,21 +55,21 @@ If you encounter this dialog, it means the installation is already in progress. 
 
 # 2. Software Usage and Configuration
 ## 2.1. Initial Software Setup
-1. Before launching the game, open the X-Plane Map Enhancement application on your desktop.<br/><img alt="alt text" height="400" src="image.png"/>
+1. Before launching the game, open the X-Plane Map Enhancement application on your desktop.<br/><img alt="alt text" height="400" src="./images/image.png"/>
 
 2. Click the small gear icon on the left sidebar to access the settings page. There are three essential configurations:
-   <img alt="alt text" height="500" src="image-1.png"/>
+   <img alt="alt text" height="500" src="./images/image-1.png"/>
    * The first path in **Scenery Folder Configuration** should point to your X-Plane installation directory. For Steam installations, this is typically located at `\SteamLibrary\steamapps\common\X-Plane 12`.
    * Set the second directory to the base package location (e.g., `D:\xplane-scenery`).
    * Configure the **Cache Options** directory. This directory stores cache files, and we recommend a size of at least 60 GB. Place it on an SSD to prevent lag.
 3. Adjust the **Advanced Settings**:
-   <img alt="alt text" height="500" src="image-2.png"/>
+   <img alt="alt text" height="500" src="./images/image-2.png"/>
    * Set **Image Quality** to "Medium" for faster map loading. If your computer specs are average, your network is moderate, or you plan to fly online, consider using "Medium" or "Low" to reduce lag.
    * **Network Timeout** is best left unchanged (default value: 30 seconds).
    * **Maximum Server Connections** should also remain at the default value (200). Setting it too low (e.g., 50) may result in numerous request timeouts, necessitating an increase in the network timeout.
 4. If you want to try Google Maps or Apple Maps, configure the HTTP Proxy in the **Proxy Settings** section. Refer to the proxy software's instructions for details.
 5. Once settings are configured, select your desired map (you can start with Bing or ArcGIS) on the main screen and click **Start**. It should display normally, as shown below:
-   <img alt="img.png" height="400" src="image-3.png"/>
+   <img alt="img.png" height="400" src="./images/image-3.png"/>
 6. Launch the game, choose an airport, and start flying.
 7. The software will load the map, and the **Loaded** count in the **Network** section will gradually increase. Typically, it should load around 10,000 to 20,000 tiles. If it keeps increasing beyond 50,000, there might be an issue, and you should force quit the game. Enabling the **Fast Loading** option in **Advanced Settings** can speed up map loading.
 8. To exit, make sure you quit the game first, then click **Stop**.
@@ -111,11 +111,11 @@ Detailed steps:
 2. Inside the `yAutoOrtho_Overlays` folder, there should be a subfolder named `Earth nav data` containing many `+00+000` folders.
 3. The `z_ao`-prefixed folders should each contain three subfolders: `Earth nav data`, `terrain`, and `textures`.
 4. In the `scenery_packs.ini` file, ensure the following directories appear at the **bottom**:
-   ![scenery-packs.ini](scenery-packs.png)
+   ![scenery-packs.ini](./images/scenery-packs.png)
 
 Commonly used plugins that may conflict with the enhanced maps:
 * Ortho4XP
-* HD global Surface 4
+* X-Plane HD Mesh Scenery
 
 ## 3.4. Slow Map Loading
 

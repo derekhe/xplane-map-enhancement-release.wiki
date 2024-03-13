@@ -51,7 +51,7 @@
 * 【不要】放到机械硬盘或者移动硬盘中，因为读取速度会很慢，会导致卡顿。
 * 0.9.4版本及以后【不需要解压】
 * 【必须】要放到【NTFS格式】的硬盘中，通常你安装的内置的硬盘不会有问题，移动硬盘可能是exFAT之类的格式，无法映射的。
-* 【确保】文件名称正确，(00021F84.png)如截图（截图未显示所有文件）：<br/>
+* 【确保】文件名称正确，如截图（截图未显示所有文件）：<br/>
 ![file-list](images/file-list-without-folder.png)<br/>
 当运行过一次以后后自动创建几个空的文件夹，是正常现象，不用理会。<br/>
 ![file-list](images/file-list.png)<br/>
@@ -123,13 +123,13 @@ Google Maps、Apple Maps需要配置代理服务器方可使用。
 ## 3.2. 点击开始后，弹出对话框提示错误
 
 * 请确保底包目录设置正确，目录下直接是那些压缩文件，不要有二级目录。<br/>
-![alt text](a8e77633f9d8459d64756559ec924fd3.jpeg)
+![alt text](./images/a8e77633f9d8459d64756559ec924fd3.jpeg)
 
 * 请确保前面设置阶段各个目录设置正确，如果是移动过文件夹请重新设置<br/>
 <img alt="images/img_2.png" height="300" src="./images/host-map.png"/>
 
 * 出现WinFSP相关问题，请重装WinFSP<br/>
-  <img alt="img_2.png" height="300" src="images/winfsp-not-install.png"/>
+  <img alt="img_2.png" height="300" src="./images/winfsp-not-install.png"/>
 
 ## 3.3. 游戏图片没有加载，还是默认地景
 
@@ -142,11 +142,11 @@ Google Maps、Apple Maps需要配置代理服务器方可使用。
 2. 进入到yAutoOrtho_Overlays应该有一个文件夹：Earth nav data，内有很多+00+000这样的文件夹
 3. z_ao打头的文件夹里面应该有三个文件夹：Earth nav data、terrain、textures
 4. scenery_packs.ini中应该有以下几个目录，并且出现在【最底下】<br/>
-   <img alt="img.png" height="500" src="scenery-packs.ini"/>
+   <img alt="img.png" height="500" src="./images/scenery-packs.png"/>
 
 目前有冲突的地景：
 * Ortho4XP
-* HD global Surface 4
+* X-Plane HD Mesh Scenery
 
 ## 3.4. 地图载入速度慢
 
