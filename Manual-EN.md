@@ -1,3 +1,5 @@
+Video tutorial: https://www.youtube.com/watch?v=DR_OYr7ICi4
+
 # 1. Software Download and Installation
 
 To download the software, you need to install two essential components:
