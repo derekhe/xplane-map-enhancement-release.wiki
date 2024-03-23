@@ -146,9 +146,11 @@ Blurriness can occur during map loading due to network limitations. It should im
 
 ## 3.9. Terrain Suddenly Missing
 
-The cause of this issue is currently unknown, but it often resolves itself after a while.
-
 ![Lost Square](./images/lost-square.png)
+
+The current suspected issues might be:
+* It's likely a network problem, but it usually resolves after a while.
+* Insufficient memory. If you have turned off or set up the system's virtual memory, it may lead to insufficient memory, as enhanced maps require a large amount of memory.
 
 ## 3.10. High CPU Usage During Loading
 
@@ -168,10 +170,13 @@ XP12 hasn't optimized map enhancement loading, resulting in high CPU usage durin
 
 ## 3.14. My XP Crashes
 
-If X-Plane crashes, try the following steps:
-1. In the application, start, wait a few seconds, click "Stop," then exit.
-2. Re-enter the game. If it still crashes, the issue may be with the game itself.
-3. If the plugin causes the crash, check X-Plane's log file (Log.txt) for clues.
+In the application, start, then after a few seconds "stop", exit, and then re-enter the game. If it still crashes, it is likely an issue with the game itself.
+If the game still crashes after starting the plugin, please first check the X-Plane log file (Log.txt) to investigate the cause.
+
+Possible reasons for the crash may include:
+* **Insufficient memory**. If you have turned off or configured the system's virtual memory, it could lead to insufficient memory, especially since enhanced maps require a large amount of memory.
+* **Unstable overclocking of the computer**. If your computer is overclocked, it may cause instability, particularly under high load.
+* **Graphics card driver issues**. If there is a problem with your graphics card driver, it could lead to crashes.
 
 ## 3.15. Device Blocked Message
 
