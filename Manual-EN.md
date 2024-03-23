@@ -141,7 +141,14 @@ These black blocks indicate failed map loading, usually due to network issues. I
 
 ## 3.8. Blurry Maps
 
-Blurriness can occur during map loading due to network limitations. It should improve once your network speeds up. You can also adjust the map's clarity to reduce network demands. If **Fast Load** mode is enabled, the area near airports may appear blurry initially but will clear up after takeoff.
+Due to network loading, the map may appear blurry, which is normal. It will clear up once the network speeds up. You can also adjust the map's clarity to reduce network demand.
+
+* Try switching to another map. Some maps may be blurry due to slow network loading.
+* If the 'Fast Load' mode is enabled, the area near the airport may be blurry, but it will return to normal after takeoff.
+* Ensure that the network timeout setting is not too short; keep it at the default value of 30 seconds.
+* Ensure that the number of concurrent connections is not too small; keep it at the default value of 200.
+* The plugin will only load high-definition maps within about 30 kilometers of the airplane, so the map near the airplane will be clearer, while maps in the distance will be blurrier.
+* You cannot compare it with offline maps like Ortho4XP, as they do not rely on the network, so their maps are always clear.
 
 ![Blurry Image 1](./images/blur-image.png)
 ![Blurry Image 2](./images/blur-image-2.png)
