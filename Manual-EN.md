@@ -85,13 +85,43 @@ Please note that Google Maps and Apple Maps require configuring a proxy server t
 You can switch maps during the game, but the changes won't take effect immediately. X-Plane needs some time to load the latest images.
 
 # 3. Common Issues
-## 3.1. "Background service failed" message upon opening the program
+## 3.1. My XP Crashes
+
+In the application, start, then after a few seconds 'stop', exit, and then re-enter the game. If it still crashes, it is likely an issue with the game itself.
+If the game still crashes after starting the plugin, please first check the X-Plane log file (Log.txt) to investigate the cause.
+Currently, the plugin is quite stable, so if there is a crash, it may be caused by other plugins.
+
+Troubleshooting steps:
+* Check the X-Plane log file (Log.txt) to investigate the cause, look at the last error message, and search online.
+* Check the scenery_packs.ini file to see if the scenery patch is at the very bottom.
+* Remove other plugins or airports to see if the problem is caused by other plugins.
+* Ensure your computer does not have insufficient memory and that virtual memory is set (virtual memory should be set to system managed).
+* Ensure your map enhancement is up to date.
+* Ensure your computer is not overclocked. Since map enhancement consumes a lot of CPU and memory, if the overclocking is unstable, it may lead to crashes. You can try reducing the overclocking.
+* Ensure your graphics card driver is up to date."
+
+## 3.2. Blurry Maps
+
+Due to network loading, the map may appear blurry, which is normal. It will clear up once the network speeds up. You can also adjust the map's clarity to reduce network demand.
+
+* Try switching to another map. Some maps may be blurry due to slow network loading.
+* If the 'Fast Load' mode is enabled, the area near the airport may be blurry, but it will return to normal after takeoff.
+* Ensure that the network timeout setting is not too short; keep it at the default value of 30 seconds.
+* Ensure that the number of concurrent connections is not too small; keep it at the default value of 200.
+* The plugin will only load high-definition maps within about 30 kilometers of the airplane, so the map near the airplane will be clearer, while maps in the distance will be blurrier.
+* You cannot compare it with offline maps like Ortho4XP, as they do not rely on the network, so their maps are always clear.
+
+![Blurry Image 1](./images/blur-image.png)
+![Blurry Image 2](./images/blur-image-2.png)
+
+
+## 3.3. "Background service failed" message upon opening the program
 
 Unfortunately, there isn't a straightforward solution for this issue. Please follow the on-screen instructions to address it.
 
 ![Startup Error](./images/startup-error.png)
 
-## 3.2. Error dialog after clicking "Start"
+## 3.4. Error dialog after clicking "Start"
 
 * Ensure that the directory settings from the previous steps are correct. If you've moved any folders, reset the settings.
   ![Host Map](./images/host-map.png)
@@ -99,7 +129,7 @@ Unfortunately, there isn't a straightforward solution for this issue. Please fol
 * If you encounter WinFSP-related problems, consider reinstalling WinFSP.
   ![WinFSP Not Installed](./images/winfsp-not-install.png)
 
-## 3.3. Images not loading, default scenery still visible
+## 3.5. Images not loading, default scenery still visible
 
 Here are some troubleshooting steps:
 
@@ -119,41 +149,28 @@ Commonly used plugins that may conflict with the enhanced maps:
 * Ortho4XP
 * X-Plane HD Mesh Scenery
 
-## 3.4. Slow Map Loading
+## 3.6. Slow Map Loading
 
 The speed at which maps load is influenced by your network connection. If your network is slow, map loading can take longer. You can try enabling the **Fast Load** option to speed up the process.
 
 Typically, normal loading times range from 1 to 2 minutes, with around 10,000 to 20,000 loaded images. However, this can vary based on network conditions and the number of airports in the loaded area.
 
-## 3.5. Why Is My Gigabit Network Slow?
+## 3.7. Why Is My Gigabit Network Slow?
 
 Having a gigabit network only refers to the speed at your ISP's entry point. The actual speed between you and the server depends on other factors. It's like having a highway up to your doorstep, but the road beyond that is narrow.
 
-## 3.6. Network Errors
+## 3.8. Network Errors
 
 Occasional network errors are normal. If you encounter a large number of errors in a short time, it indicates issues with network access or settings. Please review your settings as mentioned earlier.
 
-## 3.7. Black Blocks with Text
+## 3.9. Black Blocks with Text
 
 These black blocks indicate failed map loading, usually due to network issues. If it's a minor occurrence, you can ignore it. For persistent issues, try switching to a different map or check your network.
 
 ![Error](./images/error.png)
 
-## 3.8. Blurry Maps
 
-Due to network loading, the map may appear blurry, which is normal. It will clear up once the network speeds up. You can also adjust the map's clarity to reduce network demand.
-
-* Try switching to another map. Some maps may be blurry due to slow network loading.
-* If the 'Fast Load' mode is enabled, the area near the airport may be blurry, but it will return to normal after takeoff.
-* Ensure that the network timeout setting is not too short; keep it at the default value of 30 seconds.
-* Ensure that the number of concurrent connections is not too small; keep it at the default value of 200.
-* The plugin will only load high-definition maps within about 30 kilometers of the airplane, so the map near the airplane will be clearer, while maps in the distance will be blurrier.
-* You cannot compare it with offline maps like Ortho4XP, as they do not rely on the network, so their maps are always clear.
-
-![Blurry Image 1](./images/blur-image.png)
-![Blurry Image 2](./images/blur-image-2.png)
-
-## 3.9. Terrain Suddenly Missing
+## 3.10. Terrain Suddenly Missing
 
 ![Lost Square](./images/lost-square.png)
 
@@ -161,31 +178,22 @@ The current suspected issues might be:
 * It's likely a network problem, but it usually resolves after a while.
 * Insufficient memory. If you have turned off or set up the system's virtual memory, it may lead to insufficient memory, as enhanced maps require a large amount of memory.
 
-## 3.10. High CPU Usage During Loading
+## 3.11. High CPU Usage During Loading
 
 High CPU usage during map loading is normal. The software synthesizes many images and DDS files, which consumes CPU resources. Optimization efforts are ongoing.
 
-## 3.11. Occasional Lag During Gameplay
+## 3.12. Occasional Lag During Gameplay
 
 During gameplay, X-Plane continuously loads maps. If network requests take longer (over 10 seconds), it can cause lag. This behavior is expected. Additionally, the map loading process involves merging and compressing numerous images, leading to higher CPU usage.
 
-## 3.12. XP11 Compatibility
+## 3.13. XP11 Compatibility
 
 While tested, XP11 may have various issues, including loading speed. If problems persist, consider trying XP12. Note that XP11 is not officially supported.
 
-## 3.13. Why Is CPU Usage So High?
+## 3.14. Why Is CPU Usage So High?
 
 XP12 hasn't optimized map enhancement loading, resulting in high CPU usage during map loading. Efforts to improve this process are ongoing.
 
-## 3.14. My XP Crashes
-
-In the application, start, then after a few seconds "stop", exit, and then re-enter the game. If it still crashes, it is likely an issue with the game itself.
-If the game still crashes after starting the plugin, please first check the X-Plane log file (Log.txt) to investigate the cause.
-
-Possible reasons for the crash may include:
-* **Insufficient memory**. If you have turned off or configured the system's virtual memory, it could lead to insufficient memory, especially since enhanced maps require a large amount of memory.
-* **Unstable overclocking of the computer**. If your computer is overclocked, it may cause instability, particularly under high load.
-* **Graphics card driver issues**. If there is a problem with your graphics card driver, it could lead to crashes.
 
 ## 3.15. Device Blocked Message
 
