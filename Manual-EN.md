@@ -91,6 +91,8 @@ In the application, start, then after a few seconds 'stop', exit, and then re-en
 If the game still crashes after starting the plugin, please first check the X-Plane log file (Log.txt) to investigate the cause.
 Currently, the plugin is quite stable, so if there is a crash, it may be caused by other plugins.
 
+If your available memory is low, you can open the ‘Memory Optimization’ option in ‘Advanced Settings’ to reduce memory usage and decrease the likelihood of crashes.
+
 Troubleshooting steps:
 * Check the X-Plane log file (Log.txt) to investigate the cause, look at the last error message, and search online.
 * Check the scenery_packs.ini file to see if the scenery patch is at the very bottom.
