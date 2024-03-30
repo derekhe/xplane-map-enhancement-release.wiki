@@ -29,6 +29,8 @@ Instructions:
   ![file-list](images/file-list.png)<br/>
 - If you're familiar with it, you can use 7-Zip's testing feature to verify the integrity of all files:
   ![crc-check](images/crc-check.png)<br/>
+![image](https://github.com/derekhe/xplane-map-enhancement-release/assets/1734077/8660c77d-a9fb-4fe6-8db3-0c175fdc90f0)
+
 - In X-Plane's Custom Scenery folder:
   - **Do not include** any folders starting with `z_ao_` or the `yAutoOrtho_Overlays` folder. If present, it might be remnants from a previous AutoOrtho installation; please clean it up.
   - Remove any Ortho4XP map folders, as Ortho4XP can overwrite the enhanced maps.
