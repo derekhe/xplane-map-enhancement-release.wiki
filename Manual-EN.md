@@ -96,6 +96,7 @@ If your available memory is low, you can open the ‘Memory Optimization’ opti
 Troubleshooting steps:
 * Check the X-Plane log file (Log.txt) to investigate the cause, look at the last error message, and search online.
 * Check the scenery_packs.ini file to see if the scenery patch is at the very bottom.
+* Run `integritycheck.bat` to verify the integrity of the base package files.
 * Remove other plugins or airports to see if the problem is caused by other plugins.
 * Ensure your computer does not have insufficient memory and that virtual memory is set (virtual memory should be set to system managed).
 * Ensure your map enhancement is up to date.

@@ -44,6 +44,8 @@
 
 说明：网盘中basepackage目录中的文件是底包。底包包含多个压缩文件，后缀名是.exe .001 .002 .003等，需要下载全部文件放到一个固定目录中，例如D:\xplane-scenery。
 
+运行`integritycheck.bat`检查文件完整性，如果有文件损坏，请重新下载。
+
 注意事项：
 * 【不能】放入到XPlane的安装目录里
 * 【不能】放入到系统目录里面（例如C:\Program Files (x86)之类的）
@@ -55,8 +57,6 @@
 ![file-list](images/file-list-without-folder.png)<br/>
 当运行过一次以后后自动创建几个空的文件夹，是正常现象，不用理会。<br/>
 ![file-list](images/file-list.png)<br/>
-* 如果你知道怎么做，可以用7-Zip的测试压缩包校验和功能，检查一下所有文件是否完好。
-* ![crc-check](images/crc-check.png)
 * 在X-Plane的Custom Scenery中
   * 【不要出现】任何`z_ao_`开头的文件夹和`yAutoOrtho_Overlays`文件夹。如果有，有可能是你之前安装过AutoOrtho，请先清理。
   * 如果有Ortho4XP的图的文件夹，需要移除，因为Ortho4XP会覆盖地图增强的地图。
@@ -126,6 +126,7 @@ Google Maps、Apple Maps需要配置代理服务器方可使用。
 排查思路：
 * 查看X-Plane的日志文件（Log.txt）排查原因，查看最后的错误信息，在网上搜索一下。
 * 查看scenery_packs.ini文件，地景补丁是否在最底下。
+* 运行`integritycheck.bat`检查底包文件完整性，如果有文件损坏，请重新下载。
 * 移除其他插件或者机场，看看是不是其他插件导致的问题。
 * 确保你的电脑没有内存不足，设置了虚拟内存（虚拟内存设置为系统管理）
 * 确保你的地图增强是最新的
