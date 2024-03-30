@@ -16,6 +16,8 @@ To download the software, you need to install two essential components:
 
 Download link: [Base Package](https://github.com/derekhe/xplane-map-enhancement-release/releases/tag/basepackage-direct-read)
 
+After download base package, run `integritycheck.bat` to make sure everything is good.
+
 Instructions:
 - The provided link contains multiple compressed files with extensions like `.exe`, `.001`, `.002`, `.003`, etc. Download all these files and place them in a designated directory (e.g., `D:\xplane-scenery`).
 - **Do not** place these files in X-Plane's installation directory or system directories (e.g., `C:\Program Files (x86)`).
@@ -27,8 +29,7 @@ Instructions:
   ![file-list](images/file-list-without-folder.png)<br/>
   After running the software once, it will automatically create several empty folders, which is normal:
   ![file-list](images/file-list.png)<br/>
-- If you're familiar with it, you can use 7-Zip's testing feature to verify the integrity of all files:
-  ![crc-check](images/crc-check.png)<br/>
+
 - In X-Plane's Custom Scenery folder:
   - **Do not include** any folders starting with `z_ao_` or the `yAutoOrtho_Overlays` folder. If present, it might be remnants from a previous AutoOrtho installation; please clean it up.
   - Remove any Ortho4XP map folders, as Ortho4XP can overwrite the enhanced maps.
