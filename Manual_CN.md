@@ -40,7 +40,7 @@
 
 ## 1.2. 底包
 
-下载链接：https://pan.baidu.com/s/14RGPstHzxdaH2ZsbrjPSgQ?pwd=ga9o
+下载链接：https://pan.baidu.com/s/10Qx0WFYTiQjZ15biQyRzIw?pwd=ambw
 
 说明：网盘中basepackage目录中的文件是底包。底包包含多个压缩文件，后缀名是.exe .001 .002 .003等，需要下载全部文件放到一个固定目录中，例如D:\xplane-scenery。
 
