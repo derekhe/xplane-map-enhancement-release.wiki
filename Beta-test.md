@@ -1,1 +1,1 @@
-# Thanks for interested in. Now public test is open. Please follow the instructions to install and play: https://github.com/derekhe/xplane-map-enhancement-release/wiki/Instructions-for-installing-X%E2%80%90Plane-Map-Enhancement
+# Thanks for being interested. Now the public test is over and please wait for version 1.0 on 13th April.
