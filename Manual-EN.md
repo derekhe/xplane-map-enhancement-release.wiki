@@ -66,7 +66,7 @@ If you encounter this dialog, it means the installation is already in progress. 
    * The first path in **Scenery Folder Configuration** should point to your X-Plane installation directory. For Steam installations, this is typically located at `\SteamLibrary\steamapps\common\X-Plane 12`.
    * Set the second directory to the base package location (e.g., `D:\xplane-scenery`).
    * Configure the **Cache Options** directory. This directory stores cache files, and we recommend a size of at least 60 GB. Place it on an SSD to prevent lag.
-4. Adjust the **Advanced Settings**:
+4. Adjust the **Advanced Settings**:<br/>
    <img alt="alt text" height="500" src="./images/image-2.png"/>
    * Set **Image Quality** to "Medium" for faster map loading. If your computer specs are average, your network is moderate, or you plan to fly online, consider using "Medium" or "Low" to reduce lag.
    * **Network Timeout** is best left unchanged (default value: 30 seconds).
@@ -136,8 +136,6 @@ Due to network loading, the map may appear blurry, which is normal. It will clea
 ## 3.4. "Background service failed" message upon opening the program
 
 Unfortunately, there isn't a straightforward solution for this issue. Please follow the on-screen instructions to address it.
-
-![Startup Error](./images/startup-error.png)
 
 ## 3.5. Error dialog after clicking "Start"
 
@@ -212,11 +210,43 @@ While tested, XP11 may have various issues, including loading speed. If problems
 
 XP12 hasn't optimized map enhancement loading, resulting in high CPU usage during map loading. Efforts to improve this process are ongoing.
 
-
 ## 3.16. Device Blocked Message
 
 If your device is blocked, try exiting and re-entering the application. If the issue persists, please contact support.
 
-# 4. License
+## 3.17. How to install the new version
+Usually an overlay installation is sufficient. If the overlay installation does not work, please uninstall it and try again.
 
-License details are not applicable for the current public beta version.
+## 3.18. Software prompts Device is blocked, License is blocked, Version is too old
+
+Device is blocked and License is blocked are usually caused by incorrect payment information. Please contact the author to resolve it.
+
+Version is too old please download the latest version
+
+## 3.19. When will the authorization become invalid?
+
+* If the time has exceeded, you can repurchase it when it's due.
+* Changing the CPU hard disk, reinstalling the system, etc. may cause the authorization to become invalid, please rebind directly on the authorization page.
+
+## 3.20. I forgot my username and email
+
+Please check the email sent to you before, the title is Your MSFS2020 Map Enhancement License or Your XP Map Enhancement License. If you really can't find it, you can contact the author to solve it.
+
+## 3.21. Error when Linking Device
+
+* Please check if your username and email are correct, you can check in the email sent to you.
+* A device can only be linked to one device, if you use it elsewhere, the previous authorization will be invalidated.
+* If you link machine A and use it on machine B, then machine A will be added to the blacklist and cannot use the authorization again.
+* If you need to use it on different computers, please use different usernames or different emails to purchase multiple authorizations.
+
+## 3.22. What are the websites related to license?
+
+https://k.aiflygo.com
+
+## 3.23. How to renew?
+
+Please purchase a one and request a new license on the website.
+
+## 3.24. What should I do if I have other questions?
+
+Please submit issues in https://github.com/derekhe/msfs2020-map-enhancement/issues
