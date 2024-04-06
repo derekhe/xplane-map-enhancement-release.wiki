@@ -1,3 +1,6 @@
+Please read the manual carefully otherwise this mod won't work.
+请仔细阅读说明书否则软件不能正常工作。
+
 # Chinese user manual
 
 中文说明书下载链接:https://pan.baidu.com/s/10Qx0WFYTiQjZ15biQyRzIw?pwd=ambw 提取码:ambw 复制这段内容后打开百度网盘手机App，操作更方便哦
