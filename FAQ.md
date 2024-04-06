@@ -1,5 +1,6 @@
-Please read the manual carefully otherwise this mod won't work.
-请仔细阅读说明书否则软件不能正常工作。
+# Please read the manual carefully otherwise this mod won't work.
+
+# 请仔细阅读说明书否则软件不能正常工作。
 
 # Chinese user manual
 
