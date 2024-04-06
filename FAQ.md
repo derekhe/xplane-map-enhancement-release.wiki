@@ -1,1 +1,1 @@
-Please go to https://github.com/derekhe/xplane-map-enhancement-release/wiki/Manual-EN#3-common-issues
+Please go to https://github.com/derekhe/xplane-map-enhancement-release/wiki/Manual-EN
