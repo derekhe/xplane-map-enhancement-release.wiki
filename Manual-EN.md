@@ -26,9 +26,10 @@ Instructions:
 - Starting from version 0.9.4, there is **no need to extract** the files.
 - The base package must be stored on an **NTFS-formatted** hard drive. Internal drives typically meet this requirement, while external drives may use formats like exFAT, which cannot be mapped.
 - Verify that file names are correct (see screenshots below):
-  ![file-list](images/file-list-without-folder.png)<br/>
-  After running the software once, it will automatically create several empty folders, which is normal:
-  ![file-list](images/file-list.png)<br/>
+  ![alt text](./images/filelist.png)<br/>
+
+  After running the software once, it will automatically create several empty folders, which is normal:  
+  ![alt text](./images/file-list-with-folder.png)<br/>
 
 - In X-Plane's Custom Scenery folder:
   - **Do not include** any folders starting with `z_ao_` or the `yAutoOrtho_Overlays` folder. If present, it might be remnants from a previous AutoOrtho installation; please clean it up.
@@ -133,7 +134,7 @@ Due to network loading, the map may appear blurry, which is normal. It will clea
 ![Blurry Image 2](./images/blur-image-2.png)
 
 
-## 3.4. "Background service failed" message upon opening the program
+## 3.4. "Backend service failed" message upon opening the program
 
 Unfortunately, there isn't a straightforward solution for this issue. Please follow the on-screen instructions to address it.
 
