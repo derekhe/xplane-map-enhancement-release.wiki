@@ -1,1 +1,0 @@
-# Thanks for being interested. Now the public test is over and please wait for version 1.0 on 13th April.
