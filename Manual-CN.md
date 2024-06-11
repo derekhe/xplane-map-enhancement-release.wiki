@@ -62,6 +62,7 @@
 * 0.9.4版本及以后【不需要解压】
 * 【必须】要放到【NTFS格式】的硬盘中，通常你安装的内置的硬盘不会有问题，移动硬盘可能是exFAT之类的格式，无法映射的。
 * 【确保】文件名称正确，如截图（截图未显示所有文件）：<br/>
+* 如果安装了SimHeaven，请【不要】下载yAutoOrtho_Overlays，要不然跑道上会有树。
 
 ![alt text](./images/filelist.png)<br/>
 
@@ -73,12 +74,12 @@
   * 【不要出现】任何`z_ao_`开头的文件夹和`yAutoOrtho_Overlays`文件夹。如果有，有可能是你之前安装过AutoOrtho，请先清理。
   * 如果有Ortho4XP的图的文件夹，需要移除，因为Ortho4XP会覆盖地图增强的地图。
 
-
 ## 1.3. （高级用户）可选安装
 如果你知道你飞哪里，可以只下载对应的地图包，如果不清楚，【建议下载全部地图包】。
 
 必装：
 * yAutoOrtho_Overlays：卫星地图包
+仅支持1.0.5版本之后。如果安装了SimHeaven，请【不要】下载yAutoOrtho_Overlays，要不然跑道上会有树，强烈建议安装SimHeaven。
 
 可选：
 * z_ao_afr：非洲

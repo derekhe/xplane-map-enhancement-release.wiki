@@ -41,6 +41,7 @@ If you know the specific area you'll be flying in, you can choose to download on
 
 **Mandatory**:
 - **yAutoOrtho_Overlays**: Satellite map package
+It is only supported after version 1.0.5. If you have installed SimHeaven, **do not** download yAutoOrtho_Overlays, as it will cause trees on runways. We strongly recommend installing SimHeaven.
 
 **Optional**:
 - **z_ao_afr**: Africa
