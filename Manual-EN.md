@@ -1,36 +1,62 @@
-Video tutorial: https://www.youtube.com/watch?v=DR_OYr7ICi4
+- [1. Software Download and Installation](#1-software-download-and-installation)
+  - [1.1. Software Download Links](#11-software-download-links)
+  - [1.2. Base Package V2](#12-base-package-v2)
+  - [1.3. (Advanced Users) Optional Installation](#13-advanced-users-optional-installation)
+  - [1.4. winfsp-2.0.23075\_3.msi (Optional)](#14-winfsp-2023075_3msi-optional)
+- [2. Software Usage and Configuration](#2-software-usage-and-configuration)
+  - [2.1. Initial Software Setup](#21-initial-software-setup)
+  - [2.2. Explanation of the Main Interface](#22-explanation-of-the-main-interface)
+- [3. Common Issues](#3-common-issues)
+  - [3.1. Free Version vs Professional Version](#31-free-version-vs-professional-version)
+  - [3.2. My XP Crashes](#32-my-xp-crashes)
+  - [3.3. Blurry Maps](#33-blurry-maps)
+  - [3.4. "Backend service failed" message upon opening the program](#34-backend-service-failed-message-upon-opening-the-program)
+  - [3.5. Error dialog after clicking "Start"](#35-error-dialog-after-clicking-start)
+  - [3.6. Images not loading, default scenery still visible](#36-images-not-loading-default-scenery-still-visible)
+  - [3.7. Slow Map Loading](#37-slow-map-loading)
+  - [3.8. Why Is My Gigabit Network Slow?](#38-why-is-my-gigabit-network-slow)
+  - [3.9. Network Errors](#39-network-errors)
+  - [3.10. Black Blocks with Text](#310-black-blocks-with-text)
+  - [3.11. Terrain Suddenly Missing](#311-terrain-suddenly-missing)
+  - [3.12. High CPU Usage During Loading](#312-high-cpu-usage-during-loading)
+  - [3.13. Occasional Lag During Gameplay](#313-occasional-lag-during-gameplay)
+  - [3.14. XP11 Compatibility](#314-xp11-compatibility)
+  - [3.15. Why Is CPU Usage So High?](#315-why-is-cpu-usage-so-high)
+  - [3.16. Device Blocked Message](#316-device-blocked-message)
+  - [3.17. How to install the new version](#317-how-to-install-the-new-version)
+  - [3.18. Software prompts Device is blocked, License is blocked, Version is too old](#318-software-prompts-device-is-blocked-license-is-blocked-version-is-too-old)
+  - [3.19. When will the license become invalid?](#319-when-will-the-license-become-invalid)
+  - [3.20. I forgot my username and email](#320-i-forgot-my-username-and-email)
+  - [3.21. Error when Linking Device](#321-error-when-linking-device)
+  - [3.22. What are the websites related to license?](#322-what-are-the-websites-related-to-license)
+  - [3.23. How to renew?](#323-how-to-renew)
+  - [3.24. What should I do if I have other questions?](#324-what-should-i-do-if-i-have-other-questions)
 
 # 1. Software Download and Installation
 
 To download the software, you need to install two essential components:
 
-1. **Map Enhancement Software**
-2. **Base Package**
+1. **Map Enhancement Software** >=v1.1.0
+2. **Base Package V2**
 
 ## 1.1. Software Download Links
 
 - You can download the latest executable (`.exe`) from the following GitHub repository:
   - [X-Plane Map Enhancement Release](https://github.com/derekhe/xplane-map-enhancement-release/releases/)
 
-## 1.2. Base Package
+## 1.2. Base Package V2
 
-Download link: [Base Package](https://github.com/derekhe/xplane-map-enhancement-release/releases/tag/basepackage-direct-read)
-
-After download base package, run `integritycheck.bat` to make sure everything is good.
+Download link: [Base Package V2](https://github.com/derekhe/xplane-map-enhancement-release/releases/tag/basepackage-v2)
 
 Instructions:
-- The provided link contains multiple compressed files with extensions like `.exe`, `.001`, `.002`, `.003`, etc. Download all these files and place them in a designated directory (e.g., `D:\xplane-scenery`).
+- The provided link contains multiple files with extensions like `.exe`, `.vhd-1`, `.vhd-2`etc. Download all these files and place them in a directory (e.g., `D:\xplane-scenery`).
 - **Do not** place these files in X-Plane's installation directory or system directories (e.g., `C:\Program Files (x86)`).
 - Ensure that all files are placed in a **separate** directory without any other files.
-- Avoid using mechanical or external hard drives, as slow read speeds may cause performance issues.
-- Starting from version 0.9.4, there is **no need to extract** the files.
-- The base package must be stored on an **NTFS-formatted** hard drive. Internal drives typically meet this requirement, while external drives may use formats like exFAT, which cannot be mapped.
-- Verify that file names are correct (see screenshots below):
-  ![alt text](./images/filelist.png)<br/>
-
-  After running the software once, it will automatically create several empty folders, which is normal:  
-  ![alt text](./images/file-list-with-folder.png)<br/>
-
+- Avoid using HDD or external hard drives, as slow read speeds may cause performance issues.
+- Click every `.exe` file to merge the vhd files.
+- After all vhd files are merged, you will several `.vhd` file. You can safely delete the files you downloaded to save disk space.
+- ![VHD files](./images/vhdfiles.png)
+- If you have `simheaven` installed, you can remove the `yAutoOrtho_Overlays.vhd` to avoid trees in the airport runway.
 - In X-Plane's Custom Scenery folder:
   - **Do not include** any folders starting with `z_ao_` or the `yAutoOrtho_Overlays` folder. If present, it might be remnants from a previous AutoOrtho installation; please clean it up.
   - Remove any Ortho4XP map folders, as Ortho4XP can overwrite the enhanced maps.
@@ -41,7 +67,7 @@ If you know the specific area you'll be flying in, you can choose to download on
 
 **Mandatory**:
 - **yAutoOrtho_Overlays**: Satellite map package
-It is only supported after version 1.0.5. If you have installed SimHeaven, **do not** download yAutoOrtho_Overlays, as it will cause trees on runways. We strongly recommend installing SimHeaven.
+If you have installed SimHeaven, **do not** download yAutoOrtho_Overlays, as it will cause trees on runways. We strongly recommend installing SimHeaven.
 
 **Optional**:
 - **z_ao_afr**: Africa
@@ -78,7 +104,8 @@ If you encounter this dialog, it means the installation is already in progress. 
    <img alt="img.png" height="400" src="./images/image-3.png"/>
 7. Launch the game, choose an airport, and start flying.
 8. The software will load the map, and the **Loaded** count in the **Network** section will gradually increase. Typically, it should load around 10,000 to 20,000 tiles. If it keeps increasing beyond 50,000, there might be an issue, and you should force quit the game. Enabling the **Fast Loading** option in **Advanced Settings** can speed up map loading.
-9.  To exit, make sure you quit the game first, then click **Stop**.
+9. If there are many Error (>1000), please check your network.
+10. To exit, make sure you quit the game first, then click **Stop**.
 
 ## 2.2. Explanation of the Main Interface
 
@@ -225,14 +252,14 @@ Device is blocked and License is blocked are usually caused by incorrect payment
 
 Version is too old please download the latest version
 
-## 3.19. When will the authorization become invalid?
+## 3.19. When will the license become invalid?
 
 * If the time has exceeded, you can repurchase it when it's due.
 * Changing the CPU hard disk, reinstalling the system, etc. may cause the authorization to become invalid, please rebind directly on the authorization page.
 
 ## 3.20. I forgot my username and email
 
-Please check the email sent to you before, the title is Your MSFS2020 Map Enhancement License or Your XP Map Enhancement License. If you really can't find it, you can contact the author to solve it.
+Please check the email sent to you before, the title is `Your XP Map Enhancement License`. If you really can't find it, you can contact the author to solve it.
 
 ## 3.21. Error when Linking Device
 

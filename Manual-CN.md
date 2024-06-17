@@ -37,8 +37,8 @@
 # 1. 软件下载安装
 
 软件下载需要安装两个东西，都必须安装：
-* 地图增强软件
-* 底包。
+* 地图增强软件>=1.1.0
+* 底包V2
 
 ## 1.1. 软件下载地址
 
@@ -50,25 +50,19 @@
 
 下载链接：https://pan.baidu.com/s/10Qx0WFYTiQjZ15biQyRzIw?pwd=ambw
 
-说明：网盘中basepackage目录中的文件是底包。底包包含多个压缩文件，后缀名是.exe .001 .002 .003等，需要下载全部文件放到一个固定目录中，例如D:\xplane-scenery。
+说明：网盘中basepackage_v2目录中的文件是底包。底包包含多个文件，后缀名是.exe .vhd-1 .vhd-2等，需要下载全部文件放到一个固定目录中，例如D:\xplane-scenery。
+![File list](./images/filelist.png)
 
-运行`integritycheck.bat`检查文件完整性，如果有文件损坏，请重新下载。
+执行每个`.exe`文件合并vhd文件，最终你会得到几个很大的vhd文件。你下载的文件就可以删除了。
+![VHD files](./images/vhdfiles.png)
 
 注意事项：
 * 【不能】放入到XPlane的安装目录里
 * 【不能】放入到系统目录里面（例如C:\Program Files (x86)之类的）
 * 所有文件都放到一个【单独】的目录中，不要放其他的文件进来
 * 【不要】放到机械硬盘或者移动硬盘中，因为读取速度会很慢，会导致卡顿。
-* 0.9.4版本及以后【不需要解压】
-* 【必须】要放到【NTFS格式】的硬盘中，通常你安装的内置的硬盘不会有问题，移动硬盘可能是exFAT之类的格式，无法映射的。
 * 【确保】文件名称正确，如截图（截图未显示所有文件）：<br/>
-* 如果安装了SimHeaven，请【不要】下载yAutoOrtho_Overlays，要不然跑道上会有树。
-
-![alt text](./images/filelist.png)<br/>
-
-当运行过一次以后后自动创建几个空的文件夹，是正常现象，不用理会。<br/>
-
-![alt text](./images/file-list-with-folder.png)<br/>
+* 如果安装了SimHeaven，请删除yAutoOrtho_Overlays，要不然跑道上会有树。
 
 * 在X-Plane的Custom Scenery中
   * 【不要出现】任何`z_ao_`开头的文件夹和`yAutoOrtho_Overlays`文件夹。如果有，有可能是你之前安装过AutoOrtho，请先清理。
@@ -79,7 +73,7 @@
 
 必装：
 * yAutoOrtho_Overlays：卫星地图包
-仅支持1.0.5版本之后。如果安装了SimHeaven，请【不要】下载yAutoOrtho_Overlays，要不然跑道上会有树，强烈建议安装SimHeaven。
+如果安装了SimHeaven，请【不要】下载yAutoOrtho_Overlays，要不然跑道上会有树，强烈建议安装SimHeaven。
 
 可选：
 * z_ao_afr：非洲
@@ -116,7 +110,8 @@
    <img alt="img.png" height="400" src="images/started.png"/>
 6. 启动游戏，选择机场正常飞行即可。
 7. 软件会载入地图，此时【网络】中【已加载】会逐渐增加。大概载入1万到2万左右，如果还在不停增加到达5万以上说明有问题，需要强行退出游戏。可以打开【高级设置】中的【快速加载】选项，可以加快地图载入速度。
-8. 如需退出，【必须】要退出游戏后，点击【停止】即可。
+8. 如果【网络】中【错误】大量出现(>1000)，说明网络有一些问题，请检查网络访问。
+9. 如需退出，【必须】要退出游戏后，点击【停止】即可。
 
 ## 2.2. 主界面解释
 
