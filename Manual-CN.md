@@ -36,9 +36,10 @@
 
 # 1. 软件下载安装
 
-软件下载需要安装两个东西，都必须安装：
+软件下载需要安装：
 * 地图增强软件>=1.1.0
 * 底包V2
+* 启动Hyper-V：https://learn.microsoft.com/zh-cn/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v#enable-the-hyper-v-role-through-settings
 
 ## 1.1. 软件下载地址
 

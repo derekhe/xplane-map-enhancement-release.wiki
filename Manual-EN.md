@@ -34,10 +34,11 @@
 
 # 1. Software Download and Installation
 
-To download the software, you need to install two essential components:
+To download the software, you need to install these essential components:
 
 1. **Map Enhancement Software** >=v1.1.0
 2. **Base Package V2**
+3. **Enable Hyper-V**: https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v#enable-the-hyper-v-role-through-settings
 
 ## 1.1. Software Download Links
 

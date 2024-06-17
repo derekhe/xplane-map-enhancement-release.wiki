@@ -1,4 +1,4 @@
 @echo on
 for /f "tokens=2 delims==" %%I in ('wmic os get localdatetime /format:list') do set datetime=%%I
 set datetime=%datetime:~0,4%-%datetime:~4,2%-%datetime:~6,2%
-pcs upload "銆愬繀鐪嬨�戣蒋浠惰鏄庡強甯歌闂 %datetime%.pdf" "/map_enhancement/XPlane"
+pcs upload "【必看】软件说明及常见问题 %datetime%.pdf" "/map_enhancement/XPlane"
