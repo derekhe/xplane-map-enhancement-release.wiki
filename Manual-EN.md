@@ -1,42 +1,41 @@
 - [1. Software Download and Installation](#1-software-download-and-installation)
   - [1.1. Software Download Links](#11-software-download-links)
-  - [1.2. Base Package V2](#12-base-package-v2)
-  - [1.3. (Advanced Users) Optional Installation](#13-advanced-users-optional-installation)
-  - [1.4. winfsp-2.0.23075\_3.msi (Optional)](#14-winfsp-2023075_3msi-optional)
+  - [1.2. Install Base Package V2](#12-install-base-package-v2)
+  - [1.3. Automatical install base package](#13-automatical-install-base-package)
+  - [1.4. Manual install base package](#14-manual-install-base-package)
+    - [1.4.1. (Advanced Users) Optional Installation](#141-advanced-users-optional-installation)
+  - [1.5. winfsp-2.0.23075\_3.msi (Optional)](#15-winfsp-2023075_3msi-optional)
 - [2. Software Usage and Configuration](#2-software-usage-and-configuration)
   - [2.1. Initial Software Setup](#21-initial-software-setup)
   - [2.2. Explanation of the Main Interface](#22-explanation-of-the-main-interface)
 - [3. Common Issues](#3-common-issues)
-  - [3.1. Free Version vs Professional Version](#31-free-version-vs-professional-version)
-  - [3.2. My XP Crashes](#32-my-xp-crashes)
+  - [3.1. What are the differences between the Free and Professional versions](#31-what-are-the-differences-between-the-free-and-professional-versions)
+  - [3.2. My XP Crashed](#32-my-xp-crashed)
   - [3.3. Blurry Maps](#33-blurry-maps)
-  - [3.4. "Backend service failed" message upon opening the program](#34-backend-service-failed-message-upon-opening-the-program)
-  - [3.5. Error dialog after clicking "Start"](#35-error-dialog-after-clicking-start)
-  - [3.6. Images not loading, default scenery still visible](#36-images-not-loading-default-scenery-still-visible)
-  - [3.7. Slow Map Loading](#37-slow-map-loading)
-  - [3.8. Why Is My Gigabit Network Slow?](#38-why-is-my-gigabit-network-slow)
-  - [3.9. Network Errors](#39-network-errors)
-  - [3.10. Black Blocks with Text](#310-black-blocks-with-text)
-  - [3.11. Terrain Suddenly Missing](#311-terrain-suddenly-missing)
-  - [3.12. High CPU Usage During Loading](#312-high-cpu-usage-during-loading)
-  - [3.13. Occasional Lag During Gameplay](#313-occasional-lag-during-gameplay)
-  - [3.14. XP11 Compatibility](#314-xp11-compatibility)
-  - [3.15. Why Is CPU Usage So High?](#315-why-is-cpu-usage-so-high)
-  - [3.16. Device Blocked Message](#316-device-blocked-message)
-  - [3.17. How to install the new version](#317-how-to-install-the-new-version)
-  - [3.18. Software prompts Device is blocked, License is blocked, Version is too old](#318-software-prompts-device-is-blocked-license-is-blocked-version-is-too-old)
-  - [3.19. When will the license become invalid?](#319-when-will-the-license-become-invalid)
-  - [3.20. I forgot my username and email](#320-i-forgot-my-username-and-email)
-  - [3.21. Error when Linking Device](#321-error-when-linking-device)
-  - [3.22. What are the websites related to license?](#322-what-are-the-websites-related-to-license)
-  - [3.23. How to renew?](#323-how-to-renew)
-  - [3.24. What should I do if I have other questions?](#324-what-should-i-do-if-i-have-other-questions)
+  - [3.4. Slow Map Loading](#34-slow-map-loading)
+  - [3.5. Why is my gigabit network still slow?](#35-why-is-my-gigabit-network-still-slow)
+  - [3.6. Game Images Not Loading, Still Showing Default Scenery](#36-game-images-not-loading-still-showing-default-scenery)
+  - [3.7. Network Errors](#37-network-errors)
+  - [3.8. Black Squares with Text](#38-black-squares-with-text)
+  - [3.9. Sudden Terrain Gaps](#39-sudden-terrain-gaps)
+  - [3.10. High CPU Usage During Loading](#310-high-cpu-usage-during-loading)
+  - [3.11. Occasional Stuttering During Gameplay](#311-occasional-stuttering-during-gameplay)
+  - [3.12. Is XP11 Supported?](#312-is-xp11-supported)
+  - [3.13. Why is CPU usage so high?](#313-why-is-cpu-usage-so-high)
+  - [3.14. Device Blocked](#314-device-blocked)
+  - [3.15. How to install the new version](#315-how-to-install-the-new-version)
+  - [3.16. When will the license become invalid?](#316-when-will-the-license-become-invalid)
+  - [3.17. I forgot my username and email](#317-i-forgot-my-username-and-email)
+  - [3.18. Error when Linking Device](#318-error-when-linking-device)
+  - [3.19. What are the websites related to license?](#319-what-are-the-websites-related-to-license)
+  - [3.20. How to renew?](#320-how-to-renew)
+  - [3.21. What should I do if I have other questions?](#321-what-should-i-do-if-i-have-other-questions)
 
 # 1. Software Download and Installation
 
 To download the software, you need to install these essential components:
 
-1. **Map Enhancement Software** >=v1.1.0
+1. **Map Enhancement Software** >=v2.0.0
 2. **Base Package V2**
 
 ## 1.1. Software Download Links
@@ -44,7 +43,18 @@ To download the software, you need to install these essential components:
 - You can download the latest executable (`.exe`) from the following GitHub repository:
   - [X-Plane Map Enhancement Release](https://github.com/derekhe/xplane-map-enhancement-release/releases/)
 
-## 1.2. Base Package V2
+## 1.2. Install Base Package V2
+
+## 1.3. Automatical install base package
+
+* Setup your base package path first in the software setting
+* Click the "Downloder" icon, then choose the base package you want to download, then click "Download" button.
+
+![](./images/auto-base-package-install-en.png)
+
+## 1.4. Manual install base package
+
+If you have trouble downloading the base package, you can download it manually. The base package contains essential map data and is required for the software to function correctly.
 
 Download link: [Base Package V2](https://github.com/derekhe/xplane-map-enhancement-release/releases/tag/basepackage-v2)
 
@@ -61,7 +71,7 @@ Instructions:
   - **Do not include** any folders starting with `z_ao_` or the `yAutoOrtho_Overlays` folder. If present, it might be remnants from a previous AutoOrtho installation; please clean it up.
   - Remove any Ortho4XP map folders, as Ortho4XP can overwrite the enhanced maps.
 
-## 1.3. (Advanced Users) Optional Installation
+### 1.4.1. (Advanced Users) Optional Installation
 
 If you know the specific area you'll be flying in, you can choose to download only the corresponding map package. If you're unsure, **we recommend downloading all map packages**.
 
@@ -77,7 +87,7 @@ If you have installed SimHeaven, **do not** download yAutoOrtho_Overlays, as it 
 - **z_ao_sa**: South America
 - **z_ao_aus_pac**: Australia
 
-## 1.4. winfsp-2.0.23075_3.msi (Optional)
+## 1.5. winfsp-2.0.23075_3.msi (Optional)
 During installation, this will be **automatically installed**. If it fails due to any reason or if you previously installed an older version, please uninstall it and install the new version.
 Note: After installation, you **must** restart your computer.
 
@@ -87,195 +97,161 @@ If you encounter this dialog, it means the installation is already in progress. 
 # 2. Software Usage and Configuration
 ## 2.1. Initial Software Setup
 1. **Important system check**: If you turned off the page file and set a size limitation for it, make sure you **turn it ON** and **auto managed** by OS, otherwise you will have memory issues and cause this mod or xplane crash. If you don't know what's page file, I assume you haven't adjusted the page file settings and you can skip this. 
-2. Before launching the game, open the X-Plane Map Enhancement application on your desktop.<br/><img alt="alt text" height="400" src="./images/image.png"/>
+2. Before launching the game, open the X-Plane Map Enhancement application on your desktop.<br/><img alt="alt text" height="400" src="./images/start-up-en.png"/>
 
 3. Click the small gear icon on the left sidebar to access the settings page. There are three essential configurations:
-   <img alt="alt text" height="500" src="./images/image-1.png"/>
-   * The first path in **Scenery Folder Configuration** should point to your X-Plane installation directory. For Steam installations, this is typically located at `\SteamLibrary\steamapps\common\X-Plane 12`.
-   * Set the second directory to the base package location (e.g., `D:\xplane-scenery`).
-   * Configure the **Cache Options** directory. This directory stores cache files, and we recommend a size of at least 60 GB. Place it on an SSD to prevent lag.
-4. Adjust the **Advanced Settings**:<br/>
-   <img alt="alt text" height="500" src="./images/image-2.png"/>
-   * Set **Image Quality** to "Medium" for faster map loading. If your computer specs are average, your network is moderate, or you plan to fly online, consider using "Medium" or "Low" to reduce lag.
-   * **Network Timeout** is best left unchanged (default value: 30 seconds).
-   * **Maximum Server Connections** should also remain at the default value (200). Setting it too low (e.g., 50) may result in numerous request timeouts, necessitating an increase in the network timeout.
-5. If you want to try Google Maps or Apple Maps, configure the HTTP Proxy in the **Proxy Settings** section. Refer to the proxy software's instructions for details.
+   <img alt="alt text" height="500" src="./images/base-settings-en.png"/>
 6. Once settings are configured, select your desired map (you can start with Bing or ArcGIS) on the main screen and click **Start**. It should display normally, as shown below:
-   <img alt="img.png" height="400" src="./images/image-3.png"/>
+   <img alt="img.png" height="400" src="./images/startup-en.png"/>
+
 7. Launch the game, choose an airport, and start flying.
-8. The software will load the map, and the **Loaded** count in the **Network** section will gradually increase. Typically, it should load around 10,000 to 20,000 tiles. If it keeps increasing beyond 50,000, there might be an issue, and you should force quit the game. Enabling the **Fast Loading** option in **Advanced Settings** can speed up map loading.
-9. If there are many Error (>1000), please check your network.
-10. To exit, make sure you quit the game first, then click **Stop**.
+8. The software will load the map, and the "Loaded" count in "Network" will gradually increase. It will load approximately 10,000 to 20,000 items, depending on computer performance and network performance, and it should complete within about 5 minutes. If the network is poor or the computer performance is low, the loading time will be longer. You can enable the "Fast Load" option in "Advanced Settings" to speed up the map loading process.
+6. If a large number of "Errors" (>1000) appear and a large number of black blocks appear in the game, it indicates some network issues. Please check your network connection.
+7. To exit, you "must" exit the game first and then click "Stop".
 
 ## 2.2. Explanation of the Main Interface
 
 In the main interface, you can select different map providers such as Bing, ArcGIS, Google, and Apple. Each map has its own features and varying loading speeds. Feel free to explore and choose the one that suits your preferences and network conditions. Generally, for high-resolution coverage of China, Bing and ArcGIS are the fastest options and are worth trying.
 
-Please note that Google Maps and Apple Maps require configuring a proxy server to function properly.
-
 You can switch maps during the game, but the changes won't take effect immediately. X-Plane needs some time to load the latest images.
 
 # 3. Common Issues
 
-## 3.1. Free Version vs Professional Version
+## 3.1. What are the differences between the Free and Professional versions
 
-In terms of maps:
-* The free version provides ArcGIS, Bing, Google Maps.
-* The professional version provides other maps, with better image quality and more frequent updates.
+Regarding maps:
+* The Free version provides ArcGIS, Bing, and Google Maps.
+* The Professional version provides other maps with better image quality and more frequent updates.
 
-In terms of features:
-* The image quality in the free version can only be set to medium, while it can be set to high in the professional version.
-* The free version does not allow for color adjustment of the maps, while the professional version does.
+Regarding features:
+* The Free version can only use medium image quality, while the Professional version can be set to high.
+* The Free version cannot adjust map colors.
+* The Free version does not support the preloading feature.
 
-Future new features or optimization functions will be provided first in the professional version.
+New features or optimizations will be provided in the Professional version first.
 
-## 3.2. My XP Crashes
+## 3.2. My XP Crashed
 
-In the application, start, then after a few seconds 'stop', exit, and then re-enter the game. If it still crashes, it is likely an issue with the game itself.
-If the game still crashes after starting the plugin, please first check the X-Plane log file (Log.txt) to investigate the cause.
-Currently, the plugin is quite stable, so if there is a crash, it may be caused by other plugins.
+In the Mod, click "Start", wait a few seconds, then click "Stop", and exit the Mod. This ensures that all operations performed by the Mod are completely cleaned up. Then re-enter the game. If it still crashes, it might be an issue with the game itself.
 
-If your available memory is low, you can open the ‘Memory Optimization’ option in ‘Advanced Settings’ to reduce memory usage and decrease the likelihood of crashes.
+If the game crashes after launching the mod, first check the X-Plane log file (Log.txt) to diagnose the cause. The mod is generally stable, so crashes might be caused by other plugins.
+
+If you have limited available memory, you can enable the "Memory Optimization" option in the "Advanced Settings" to reduce memory usage and decrease the likelihood of crashes.
 
 Troubleshooting steps:
-* Check the X-Plane log file (Log.txt) to investigate the cause, look at the last error message, and search online.
-* Check the scenery_packs.ini file to see if the scenery patch is at the very bottom.
-* Run `integritycheck.bat` to verify the integrity of the base package files.
-* Remove other plugins or airports to see if the problem is caused by other plugins.
-* Ensure your computer does not have insufficient memory and that virtual memory is set (virtual memory should be set to system managed).
+* Check the X-Plane log file (Log.txt) for the last error message and search for it online.
+* Ensure the scenery_packs.ini file has the scenery patches at the bottom.
+* Remove other plugins or airports to see if they are causing the issue.
+* Make sure your computer is not running out of memory and has virtual memory set (set virtual memory to system managed).
 * Ensure your map enhancement is up to date.
-* Ensure your computer is not overclocked. Since map enhancement consumes a lot of CPU and memory, if the overclocking is unstable, it may lead to crashes. You can try reducing the overclocking.
-* Ensure your graphics card driver is up to date."
+* Ensure your computer is not overclocked. Map enhancement consumes a lot of CPU and memory, and unstable overclocking might cause crashes. Try reducing the overclocking.
+* Ensure your graphics card driver is up to date.
 
 ## 3.3. Blurry Maps
 
-Due to network loading, the map may appear blurry, which is normal. It will clear up once the network speeds up. You can also adjust the map's clarity to reduce network demand.
+Blurry maps can occur due to network loading issues, which is normal. Once the network speed improves, the maps should become clear. You can also adjust the map resolution to reduce network demand.
 
-* Try switching to another map. Some maps may be blurry due to slow network loading.
-* If the 'Fast Load' mode is enabled, the area near the airport may be blurry, but it will return to normal after takeoff.
-* Ensure that the network timeout setting is not too short; keep it at the default value of 30 seconds.
-* Ensure that the number of concurrent connections is not too small; keep it at the default value of 200.
-* The plugin will only load high-definition maps within about 30 kilometers of the airplane, so the map near the airplane will be clearer, while maps in the distance will be blurrier.
-* You cannot compare it with offline maps like Ortho4XP, as they do not rely on the network, so their maps are always clear.
+* Enable "Preload" in the settings.
+* Try switching to a different map. Some maps may load slowly due to network issues, causing them to appear blurry.
+* If "Fast Load" mode is enabled, the area around the airport might be blurry, but it should clear up after takeoff.
+* Ensure the network timeout setting is not too short; keep it at the default value of 30 seconds.
+* Ensure the number of concurrent connections is not too low; keep it at the default value of 200.
+* The plugin only loads high-resolution maps within approximately 30 kilometers of the aircraft, so maps close to the aircraft will be clearer, while distant maps may appear blurry.
+* You cannot compare this with offline maps like Ortho4XP, which do not rely on network connections and are always clear.
 
-![Blurry Image 1](./images/blur-image.png)
-![Blurry Image 2](./images/blur-image-2.png)
+## 3.4. Slow Map Loading
 
+Map loading speed is related to network performance. If the network is poor, map loading will be slow. You can try using the "Fast Load" option to speed up the map loading process.
 
-## 3.4. "Backend service failed" message upon opening the program
+Typically, loading takes about 1 to 2 minutes, with around 10,000 to 20,000 images being loaded, depending on the network conditions and the number of airports in the loading area.
 
-Unfortunately, there isn't a straightforward solution for this issue. Please follow the on-screen instructions to address it.
+## 3.5. Why is my gigabit network still slow?
 
-## 3.5. Error dialog after clicking "Start"
+A gigabit connection only refers to the speed provided by your ISP to your home. It doesn't guarantee the speed between your home and the server. It's like having a highway right outside your door, but if the road a kilometer away is a narrow path, you still won't get there quickly.
 
-* Ensure that the directory settings from the previous steps are correct. If you've moved any folders, reset the settings.
-  ![Host Map](./images/host-map.png)
+## 3.6. Game Images Not Loading, Still Showing Default Scenery
 
-* If you encounter WinFSP-related problems, consider reinstalling WinFSP.
-  ![WinFSP Not Installed](./images/winfsp-not-install.png)
+* If you have Ortho4XP installed, you need to remove it because Ortho4XP will override the enhanced maps.
+* Ensure that the base package for the area you want to fly in has been downloaded; otherwise, the default scenery will be displayed.
+* Other scenery plugins might be overriding the enhanced maps, so you may need to disable them.
 
-## 3.6. Images not loading, default scenery still visible
-
-Here are some troubleshooting steps:
-
-* If you have Ortho4XP installed, remove it. Ortho4XP can overwrite the enhanced maps.
-* Confirm that you've downloaded the base package for the region you intend to fly in; otherwise, you'll see the default scenery.
-* Check if any other scenery plugins are conflicting with the enhanced maps.
-
-Detailed steps:
-1. After launching, your X-Plane Custom Scenery directory should contain the following folders. If not, verify that the directory settings in the application are correct and ensure WinFSP is installed.
-   ![Custom Scenery After Startup](./images/custom-scenery-after-startup.png)
-2. Inside the `yAutoOrtho_Overlays` folder, there should be a subfolder named `Earth nav data` containing many `+00+000` folders.
-3. The `z_ao`-prefixed folders should each contain three subfolders: `Earth nav data`, `terrain`, and `textures`.
-4. In the `scenery_packs.ini` file, ensure the following directories appear at the **bottom**:
-   ![scenery-packs.ini](./images/scenery-packs.png)
-
-Commonly used plugins that may conflict with the enhanced maps:
+Currently known conflicting scenery plugins:
 * Ortho4XP
 * X-Plane HD Mesh Scenery
 
-## 3.7. Slow Map Loading
+## 3.7. Network Errors
 
-The speed at which maps load is influenced by your network connection. If your network is slow, map loading can take longer. You can try enabling the **Fast Load** option to speed up the process.
+A few network errors are normal. However, if you encounter many errors in a short period, it indicates network access or configuration issues. Please refer to the previous settings for troubleshooting.
 
-Typically, normal loading times range from 1 to 2 minutes, with around 10,000 to 20,000 loaded images. However, this can vary based on network conditions and the number of airports in the loaded area.
+## 3.8. Black Squares with Text
 
-## 3.8. Why Is My Gigabit Network Slow?
-
-Having a gigabit network only refers to the speed at your ISP's entry point. The actual speed between you and the server depends on other factors. It's like having a highway up to your doorstep, but the road beyond that is narrow.
-
-## 3.9. Network Errors
-
-Occasional network errors are normal. If you encounter a large number of errors in a short time, it indicates issues with network access or settings. Please review your settings as mentioned earlier.
-
-## 3.10. Black Blocks with Text
-
-These black blocks indicate failed map loading, usually due to network issues. If it's a minor occurrence, you can ignore it. For persistent issues, try switching to a different map or check your network.
+Black squares with text appear when the map fails to load, usually due to network issues. If only a few appear, you can ignore them. If many appear, try switching to a different map or check your network connection.
 
 ![Error](./images/error.png)
 
 
-## 3.11. Terrain Suddenly Missing
+## 3.9. Sudden Terrain Gaps
 
-![Lost Square](./images/lost-square.png)
+<img alt="img.png" src="./images/lost-square.png" width="600"/>
 
-The current suspected issues might be:
-* It's likely a network problem, but it usually resolves after a while.
-* Insufficient memory. If you have turned off or set up the system's virtual memory, it may lead to insufficient memory, as enhanced maps require a large amount of memory.
+Possible causes:
+* Most likely a network issue, but it usually resolves itself after a while.
+* Insufficient memory. If you've disabled or limited your system's virtual memory, it might lead to memory shortages. Enhanced maps require a lot of memory.
 
-## 3.12. High CPU Usage During Loading
+You can try enabling the "Preload" feature.
 
-High CPU usage during map loading is normal. The software synthesizes many images and DDS files, which consumes CPU resources. Optimization efforts are ongoing.
+## 3.10. High CPU Usage During Loading
 
-## 3.13. Occasional Lag During Gameplay
+This is normal because loading enhanced maps involves processing a large number of images, which consumes a lot of CPU resources. I'm continuously optimizing this process, but haven't found a better solution yet.
 
-During gameplay, X-Plane continuously loads maps. If network requests take longer (over 10 seconds), it can cause lag. This behavior is expected. Additionally, the map loading process involves merging and compressing numerous images, leading to higher CPU usage.
+## 3.11. Occasional Stuttering During Gameplay
 
-## 3.14. XP11 Compatibility
+During gameplay, X-Plane continuously loads maps, assuming the images come from a fast disk. However, they actually come from the network. If the network is slow, request times can exceed 10 seconds, causing stuttering. This is normal.
 
-While tested, XP11 may have various issues, including loading speed. If problems persist, consider trying XP12. Note that XP11 is not officially supported.
+Loading also involves processing and compressing a large number of images, leading to high CPU usage, which is also normal.
 
-## 3.15. Why Is CPU Usage So High?
+It's recommended to enable the "Preload" feature.
 
-XP12 hasn't optimized map enhancement loading, resulting in high CPU usage during map loading. Efforts to improve this process are ongoing.
+## 3.12. Is XP11 Supported?
 
-## 3.16. Device Blocked Message
+XP11 has been tested and can be used, but it may encounter various issues (including loading speed problems). If you experience issues, consider trying XP12. XP11 is not officially supported.
 
-If your device is blocked, try exiting and re-entering the application. If the issue persists, please contact support.
+## 3.13. Why is CPU usage so high?
 
-## 3.17. How to install the new version
+Since XP12 hasn't optimized for enhanced maps, loading these maps involves processing a large number of images and DDS files, which consumes a lot of CPU resources. This is normal. I'm continuously working on optimizing this process, but haven't found a better solution yet.
+
+## 3.14. Device Blocked
+
+This usually happens due to issues with network access to the verification server. Try exiting and re-entering the application. If the problem persists, please contact the developer.
+
+## 3.15. How to install the new version
+
 Usually an overlay installation is sufficient. If the overlay installation does not work, please uninstall it and try again.
 
-## 3.18. Software prompts Device is blocked, License is blocked, Version is too old
-
-Device is blocked and License is blocked are usually caused by incorrect payment information. Please contact the author to resolve it.
-
-Version is too old please download the latest version
-
-## 3.19. When will the license become invalid?
+## 3.16. When will the license become invalid?
 
 * If the time has exceeded, you can repurchase it when it's due.
 * Changing the CPU hard disk, reinstalling the system, etc. may cause the authorization to become invalid, please rebind directly on the authorization page.
 
-## 3.20. I forgot my username and email
+## 3.17. I forgot my username and email
 
 Please check the email sent to you before, the title is `Your XP Map Enhancement License`. If you really can't find it, you can contact the author to solve it.
 
-## 3.21. Error when Linking Device
+## 3.18. Error when Linking Device
 
 * Please check if your username and email are correct, you can check in the email sent to you.
 * A device can only be linked to one device, if you use it elsewhere, the previous authorization will be invalidated.
 * If you link machine A and use it on machine B, then machine A will be added to the blacklist and cannot use the authorization again.
 * If you need to use it on different computers, please use different usernames or different emails to purchase multiple authorizations.
 
-## 3.22. What are the websites related to license?
+## 3.19. What are the websites related to license?
 
 https://k.aiflygo.com
 
-## 3.23. How to renew?
+## 3.20. How to renew?
 
 Please purchase a one and request a new license on the website.
 
-## 3.24. What should I do if I have other questions?
+## 3.21. What should I do if I have other questions?
 
 Please submit issues in https://github.com/derekhe/msfs2020-map-enhancement/issues
