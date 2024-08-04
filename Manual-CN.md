@@ -97,10 +97,10 @@
 
 # 2. 软件使用及设置
 ## 2.1. 软件初次使用设置
-1. 在打开游戏前，打开桌面X-Plane Map Enhancement进入主界面。<br/><img alt="alt text" height="400" src="images/start-up.png"/>
+1. 在打开游戏前，打开桌面X-Plane Map Enhancement进入主界面。<br/><img alt="alt text" height="500" src="images/start-up.png"/>
 
 2. 点击左边侧边栏小齿轮进入设置界面，有三个地方【必须】要设置
-<img src="images/basic-settings.png" width="500"/><br/>
+<img src="images/basic-settings.png" width="800"/><br/>
     
 2. 如果需要尝试谷歌地图、苹果地图，请在【代理设置】中配置好HTTP Proxy，具体请参考代理软件的使用说明。
 3. 设置好以后进入主界面选择需要的地图（可以先试试Bing或者ArcGIS），然后点击【开始】应该就可以了。正常情况应该会如图显示：<br/>
