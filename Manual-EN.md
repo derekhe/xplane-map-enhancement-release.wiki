@@ -100,9 +100,9 @@ If you encounter this dialog, it means the installation is already in progress. 
 2. Before launching the game, open the X-Plane Map Enhancement application on your desktop.<br/><img alt="alt text" height="400" src="./images/start-up-en.png"/>
 
 3. Click the small gear icon on the left sidebar to access the settings page. There are three essential configurations:
-   <img alt="alt text" height="500" src="./images/base-settings-en.png"/>
+   <img alt="alt text" height="800" src="./images/base-settings-en.png"/>
 6. Once settings are configured, select your desired map (you can start with Bing or ArcGIS) on the main screen and click **Start**. It should display normally, as shown below:<br/>
-   <img alt="img.png" height="400" src="./images/startup-en.png"/>
+   <img alt="img.png" height="800" src="./images/startup-en.png"/>
 
 7. Launch the game, choose an airport, and start flying.
 8. The software will load the map, and the "Loaded" count in "Network" will gradually increase. It will load approximately 10,000 to 20,000 items, depending on computer performance and network performance, and it should complete within about 5 minutes. If the network is poor or the computer performance is low, the loading time will be longer. You can enable the "Fast Load" option in "Advanced Settings" to speed up the map loading process.
