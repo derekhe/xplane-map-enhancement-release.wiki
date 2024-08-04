@@ -101,7 +101,7 @@ If you encounter this dialog, it means the installation is already in progress. 
 
 3. Click the small gear icon on the left sidebar to access the settings page. There are three essential configurations:
    <img alt="alt text" height="500" src="./images/base-settings-en.png"/>
-6. Once settings are configured, select your desired map (you can start with Bing or ArcGIS) on the main screen and click **Start**. It should display normally, as shown below:
+6. Once settings are configured, select your desired map (you can start with Bing or ArcGIS) on the main screen and click **Start**. It should display normally, as shown below:</br>
    <img alt="img.png" height="400" src="./images/startup-en.png"/>
 
 7. Launch the game, choose an airport, and start flying.
