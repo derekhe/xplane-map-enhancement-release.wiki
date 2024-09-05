@@ -165,6 +165,11 @@ Map loading speed is related to network performance. If the network is poor, map
 
 Typically, loading takes about 1 to 2 minutes, with around 10,000 to 20,000 images being loaded, depending on the network conditions and the number of airports in the loading area.
 
+If loading exceeds 20,000 and still hasn't entered, this situation is quite rare:
+* It is possible that antivirus software is scanning and reading the base package, causing the speed to slow down. You can try disabling the antivirus software or adding the base package directory and X-Plane directory to the whitelist.
+* It is possible that some plugins are conflicting. Please disable the plugins in `Resources\plugins` one by one to see if there is a plugin conflict.
+* It is possible that some scenery plugins are conflicting. You can try disabling other scenery plugins to see if there is a conflict.
+
 ## 3.5. Why is my gigabit network still slow?
 
 A gigabit connection only refers to the speed provided by your ISP to your home. It doesn't guarantee the speed between your home and the server. It's like having a highway right outside your door, but if the road a kilometer away is a narrow path, you still won't get there quickly.
