@@ -169,6 +169,7 @@ If loading exceeds 20,000 and still hasn't entered, this situation is quite rare
 * It is possible that antivirus software is scanning and reading the base package, causing the speed to slow down. You can try disabling the antivirus software or adding the base package directory and X-Plane directory to the whitelist.
 * It is possible that some plugins are conflicting. Please disable the plugins in `Resources\plugins` one by one to see if there is a plugin conflict.
 * It is possible that some scenery plugins are conflicting. You can try disabling other scenery plugins to see if there is a conflict.
+* If you put the cache file or the base package into a slow disk (like usb removable drive, HDD), please move them into a fast disk.
 
 ## 3.5. Why is my gigabit network still slow?
 
