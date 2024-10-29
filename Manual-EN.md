@@ -165,6 +165,11 @@ Map loading speed is related to network performance. If the network is poor, map
 
 Typically, loading takes about 1 to 2 minutes, with around 10,000 to 20,000 images being loaded, depending on the network conditions and the number of airports in the loading area.
 
+If loading exceeds 20,000 and still hasn't entered, this situation is quite rare:
+* It is possible that antivirus software is scanning and reading the base package, causing the speed to slow down. You can try disabling the antivirus software or adding the base package directory and X-Plane directory to the whitelist.
+* It is possible that some plugins are conflicting. Please disable the plugins in `Resources\plugins` one by one to see if there is a plugin conflict.
+* It is possible that some scenery plugins are conflicting. You can try disabling other scenery plugins to see if there is a conflict.
+
 You can try:
 * Switch to another map provider
 * If you put the game, the cache file or the base package into a slow disk (like usb removable drive, HDD), please move them into a fast disk.
@@ -172,11 +177,6 @@ You can try:
 * Slightly increase the value of "Network timeout", try values (35,40,45), don't put a large number.
 * Turn off the "Retry failed request" in the "Network settings"
 * Turn on "Fast load" in the above doesn't work, this will largely reduce amount of data XPlane requires, but it cause the ground to be blurry around the airport. After you leave the ground, it will load normal data.
-
-If loading exceeds 20,000 and still hasn't entered, this situation is quite rare:
-* It is possible that antivirus software is scanning and reading the base package, causing the speed to slow down. You can try disabling the antivirus software or adding the base package directory and X-Plane directory to the whitelist.
-* It is possible that some plugins are conflicting. Please disable the plugins in `Resources\plugins` one by one to see if there is a plugin conflict.
-* It is possible that some scenery plugins are conflicting. You can try disabling other scenery plugins to see if there is a conflict.
 
 ## 3.5. Why is my gigabit network still slow?
 
