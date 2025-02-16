@@ -181,6 +181,14 @@ If loading exceeds 20,000 and still hasn't entered, this situation is quite rare
 * It is possible that some plugins are conflicting. Please disable the plugins in `Resources\plugins` one by one to see if there is a plugin conflict.
 * It is possible that some scenery plugins are conflicting. You can try disabling other scenery plugins to see if there is a conflict.
 
+You can try:
+* Switch to another map provider
+* If you put the game, the cache file or the base package into a slow disk (like usb removable drive, HDD), please move them into a fast disk.
+* Check your router's performance, the parallel loading threads are about 200. If your router can't load fast, then you can adjust the network loading threads value in the settings (try, 150, 100, 50). And see which works the best.
+* Slightly increase the value of "Network timeout", try values (35,40,45), don't put a large number.
+* Turn off the "Retry failed request" in the "Network settings"
+* Turn on "Fast load" in the above doesn't work, this will largely reduce amount of data XPlane requires, but it cause the ground to be blurry around the airport. After you leave the ground, it will load normal data.
+
 ## 3.5. Why is my gigabit network still slow?
 
 A gigabit connection only refers to the speed provided by your ISP to your home. It doesn't guarantee the speed between your home and the server. It's like having a highway right outside your door, but if the road a kilometer away is a narrow path, you still won't get there quickly.
