@@ -9,6 +9,7 @@
   - [2.1. Initial Software Setup](#21-initial-software-setup)
   - [2.2. Explanation of the Main Interface](#22-explanation-of-the-main-interface)
 - [3. Common Issues](#3-common-issues)
+  - [Unable to mount VHD file](#unable-to-mount-vhd-file)
   - [3.1. What are the differences between the Free and Professional versions](#31-what-are-the-differences-between-the-free-and-professional-versions)
   - [3.2. My XP Crashed](#32-my-xp-crashed)
   - [3.3. Blurry Maps](#33-blurry-maps)
@@ -116,6 +117,16 @@ In the main interface, you can select different map providers such as Bing, ArcG
 You can switch maps during the game, but the changes won't take effect immediately. X-Plane needs some time to load the latest images.
 
 # 3. Common Issues
+
+## Unable to mount VHD file
+
+There maybe a driver issue or the vhd file is broken. Please try to attach the vhd file manually: https://learn.microsoft.com/en-us/windows-server/storage/disk-management/manage-virtual-hard-disks#attach-a-vhd
+
+If you have done it, please detach the vhd file and run the software again: https://learn.microsoft.com/en-us/windows-server/storage/disk-management/manage-virtual-hard-disks#detach-a-vhd
+
+If you can't do it manually, then you may have OS issue or driver issues. You can search the error and fix it.
+
+In device manager in windows there are 2 devices related to vhd. Search for system devices a check if Microsoft Virtual Drive enumerator and Microsoft Hyper-V Virtualization Infrastructure Driver are enabled. If not, enable them and try again.
 
 ## 3.1. What are the differences between the Free and Professional versions
 
