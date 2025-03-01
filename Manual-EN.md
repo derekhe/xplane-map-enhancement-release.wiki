@@ -106,7 +106,7 @@ If you encounter this dialog, it means the installation is already in progress. 
    <img alt="img.png" height="800" src="./images/startup-en.png"/>
 
 7. Launch the game, choose an airport, and start flying.
-8. The software will load the map, and the "Loaded" count in "Network" will gradually increase. It will load approximately 10,000 to 20,000 items, depending on computer performance and network performance, and it should complete within about 5 minutes. If the network is poor or the computer performance is low, the loading time will be longer. You can enable the "Fast Load" option in "Advanced Settings" to speed up the map loading process.
+8. The software will load the map, and the "Loaded" count in "Network" will gradually increase. It will load approximately 10,000 to 20,000 items, depending on computer performance and network performance, and it should complete within about 5 minutes. If the network is poor or the computer performance is low, the loading time will be longer.
 6. If a large number of "Errors" (>1000) appear and a large number of black blocks appear in the game, it indicates some network issues. Please check your network connection.
 7. To exit, you "must" exit the game first and then click "Stop".
 
@@ -164,15 +164,13 @@ Blurry maps can occur due to network loading issues, which is normal. Once the n
 
 * Enable "Preload" in the settings.
 * Try switching to a different map. Some maps may load slowly due to network issues, causing them to appear blurry.
-* If "Fast Load" mode is enabled, the area around the airport might be blurry, but it should clear up after takeoff.
 * Ensure the network timeout setting is not too short; keep it at the default value of 30 seconds.
 * Ensure the number of concurrent connections is not too low; keep it at the default value of 200.
-* The plugin only loads high-resolution maps within approximately 30 kilometers of the aircraft, so maps close to the aircraft will be clearer, while distant maps may appear blurry.
 * You cannot compare this with offline maps like Ortho4XP, which do not rely on network connections and are always clear.
 
 ## 3.4. Slow Map Loading
 
-Map loading speed is related to network performance. If the network is poor, map loading will be slow. You can try using the "Fast Load" option to speed up the map loading process.
+Map loading speed is related to network performance. If the network is poor, map loading will be slow.
 
 Typically, loading takes about 1 to 2 minutes, with around 10,000 to 20,000 images being loaded, depending on the network conditions and the number of airports in the loading area.
 
@@ -187,7 +185,6 @@ You can try:
 * Check your router's performance, the parallel loading threads are about 200. If your router can't load fast, then you can adjust the network loading threads value in the settings (try, 150, 100, 50). And see which works the best.
 * Slightly increase the value of "Network timeout", try values (35,40,45), don't put a large number.
 * Turn off the "Retry failed request" in the "Network settings"
-* Turn on "Fast load" in the above doesn't work, this will largely reduce amount of data XPlane requires, but it cause the ground to be blurry around the airport. After you leave the ground, it will load normal data.
 
 ## 3.5. Why is my gigabit network still slow?
 
@@ -221,8 +218,6 @@ Black squares with text appear when the map fails to load, usually due to networ
 Possible causes:
 * Most likely a network issue, but it usually resolves itself after a while.
 * Insufficient memory. If you've disabled or limited your system's virtual memory, it might lead to memory shortages. Enhanced maps require a lot of memory.
-
-You can try enabling the "Preload" feature.
 
 ## 3.10. High CPU Usage During Loading
 
