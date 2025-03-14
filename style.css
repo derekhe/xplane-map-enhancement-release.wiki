@@ -1,0 +1,225 @@
+/* Pandoc HTML 输出样式表 */
+/* 主要设置页面宽度为浏览器宽度的 80% 并增加左侧固定目录 */
+
+/* 基本页面设置 - 修改为适应左侧目录 */
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+    display: flex;
+}
+
+/* 内容区域 */
+.content-wrapper {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2em;
+}
+
+/* 目录样式 */
+.toc-sidebar {
+    width: 280px;
+    height: 100vh;
+    overflow-y: auto;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background-color: #f8f9fa;
+    padding: 1.5em 1em;
+    border-right: 1px solid #e1e4e8;
+}
+
+/* 主内容样式 */
+.main-content {
+    margin-left: 280px;
+    width: calc(100% - 280px);
+    padding: 2em;
+}
+
+/* 目录列表样式 */
+#TOC {
+    font-size: 0.9em;
+}
+
+#TOC ul {
+    padding-left: 1.5em;
+    margin: 0.5em 0;
+}
+
+#TOC li {
+    margin: 0.3em 0;
+    line-height: 1.4;
+}
+
+#TOC a {
+    color: #0366d6;
+    text-decoration: none;
+    display: block;
+    padding: 0.2em 0.5em;
+    border-radius: 3px;
+}
+
+#TOC a:hover {
+    background-color: rgba(3, 102, 214, 0.1);
+}
+
+/* 目录标题 */
+#TOC::before {
+    content: "目录";
+    display: block;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 1em;
+    color: #222;
+    border-bottom: 1px solid #e1e4e8;
+    padding-bottom: 0.5em;
+}
+
+/* 标题样式 */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    line-height: 1.25;
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+    color: #222;
+}
+
+h1 { font-size: 2.2em; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+h2 { font-size: 1.8em; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+h3 { font-size: 1.5em; }
+h4 { font-size: 1.25em; }
+h5 { font-size: 1em; }
+h6 { font-size: 0.85em; color: #777; }
+
+/* 链接样式 */
+a {
+    color: #0366d6;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* 段落和文本 */
+p {
+    margin: 1em 0;
+}
+
+/* 代码块 */
+pre {
+    background-color: #f6f8fa;
+    border-radius: 3px;
+    padding: 16px;
+    overflow: auto;
+    line-height: 1.45;
+}
+
+code {
+    background-color: rgba(27, 31, 35, 0.05);
+    border-radius: 3px;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    padding: 0.2em 0.4em;
+    font-size: 85%;
+}
+
+pre code {
+    background-color: transparent;
+    padding: 0;
+}
+
+/* 表格 */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1em 0;
+}
+
+th, td {
+    padding: 8px 12px;
+    border: 1px solid #dfe2e5;
+}
+
+th {
+    background-color: #f6f8fa;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background-color: #f8f8f8;
+}
+
+/* 引用块 */
+blockquote {
+    border-left: 4px solid #dfe2e5;
+    color: #6a737d;
+    margin: 0;
+    padding: 0 1em;
+}
+
+/* 水平分隔线 */
+hr {
+    height: 0.25em;
+    border: 0;
+    background-color: #e1e4e8;
+    margin: 24px 0;
+}
+
+/* 列表 */
+ul, ol {
+    padding-left: 2em;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+/* 图片 */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* 响应式设计 */
+@media (max-width: 992px) {
+    body {
+        display: block;
+    }
+    
+    .toc-sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        border-right: none;
+        border-bottom: 1px solid #e1e4e8;
+    }
+    
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 1em;
+    }
+    
+    #TOC ul {
+        padding-left: 1.2em;
+    }
+}
+
+/* 打印样式 */
+@media print {
+    body {
+        display: block;
+    }
+    
+    .toc-sidebar {
+        display: none;
+    }
+    
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 0;
+    }
+}
