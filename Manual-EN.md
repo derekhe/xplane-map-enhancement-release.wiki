@@ -1,5 +1,3 @@
-Please note v3 has a bug that cause blurry ground, I'm still working on this, if you experience the same, please visit: https://github.com/derekhe/xplane-map-enhancement-release/issues/115
-
 - [1. Software Download and Installation](#1-software-download-and-installation)
   - [1.1. Software Download Links](#11-software-download-links)
   - [1.2. Install Base Package V3](#12-install-base-package-v3)
